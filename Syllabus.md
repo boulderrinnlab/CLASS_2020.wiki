@@ -3,7 +3,8 @@
 Read Chapters 1-3 for Monday Jan 22
 
 # January 15: Set up terminals and practice examples in Chapters 1-3
-    ## Terminals:
+
+## Terminals:
 
 Mac: suggested iterm2
 https://iterm2.com/
@@ -12,26 +13,26 @@ PC/Linux: Suggested
 Cmder: https://cmder.net/
 ZOC ($80.00): https://www.emtec.com/zoc/
 
-    ## File transfer program: FILEZILLA
+## File transfer program: FILEZILLA
 https://filezilla-project.org/
 
 # January 17: ENCODE data reproducibility and Example datasets
 
-    ##Overview of Encode / ChIP and Transposons as missing regulatory regions
+##Overview of Encode / ChIP and Transposons as missing regulatory regions
 https://www.genome.gov/Funded-Programs-Projects/ENCODE-Project-ENCyclopedia-Of-DNA-Elements
 
-    ##Encode Data portal
+##Encode Data portal
 https://www.encodeproject.org/search/?type=Experiment&status=released
-        ### Go through each category and get familiar — we will specifically be looking at:
-            #### DNA binding / TF-CHIPseq / Released / GRCh38 / K562
-                ##### Note that the data can be put in carts 
+### Go through each category and get familiar — we will specifically be looking at:
+#### DNA binding / TF-CHIPseq / Released / GRCh38 / K562
+##### Note that the data can be put in carts 
 
-    ##Exploring meta data in unix
+##Exploring meta data in unix
 Print out meta data {;} # Top right corner  
 
 Ls, head, tail, cat, awk / grep intro
 
- ## Let’s figure out the best way to take notes in “MARK DOWN” !!
+## Let’s figure out the best way to take notes in “MARK DOWN” !!
 Evernote 
 TXT
 ATOM
@@ -40,9 +41,9 @@ ATOM
 
 # January 22: Start Organizing Meta Data into “Sample” File 
 
-    ## We will need to make a file with all the sample information we want
-        ### First try in excel to understand the column numbers 
-        ### Then let’s try putting together a sample file using Awk and Grep
+## We will need to make a file with all the sample information we want
+### First try in excel to understand the column numbers 
+### Then let’s try putting together a sample file using Awk and Grep
 
 ???? Preplan based on encode download files ????
 

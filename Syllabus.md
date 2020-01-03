@@ -33,7 +33,11 @@ https://www.encodeproject.org/search/?type=Experiment&status=released
 ##### Note that the data can be put in carts 
 
 ## Exploring meta data in unix
-Print out meta data {;} # Top right corner  
+Print out meta data 
+```
+select samples, click columns add control, click on table and then download .tsv 
+
+```
 
 Ls, head, tail, cat, awk / grep intro
 

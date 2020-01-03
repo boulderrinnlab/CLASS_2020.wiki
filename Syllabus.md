@@ -22,6 +22,10 @@ https://filezilla-project.org/
 ## Overview of Encode / ChIP and Transposons as missing regulatory regions
 https://www.genome.gov/Funded-Programs-Projects/ENCODE-Project-ENCyclopedia-Of-DNA-Elements
 
+```
+What is a promoter and transcription factor?
+```
+
 ## Encode Data portal
 https://www.encodeproject.org/search/?type=Experiment&status=released
 ### Go through each category and get familiar — we will specifically be looking at:

@@ -15,6 +15,15 @@ https://www.youtube.com/watch?v=NTfOnGZUZDk&feature=youtu.be
 ### Invisible doors
 ####How initial “bash” genius decided to be able to have permanent hidden “backdoors” in any terminal 😞
 
+### BASH-BIBLE
+#### If you love simple programs in bash and or limited dependencies -- here is a "github book" -- maybe inspire you to author a git-book, thesis markdown etc.
+
+```
+https://github.com/dylanaraps/pure-bash-bible/find/master
+```
+
+
+
 ``` 
 https://www.archive.ece.cmu.edu/~ganger/712.fall02/papers/p761-thompson.pdf
 ```

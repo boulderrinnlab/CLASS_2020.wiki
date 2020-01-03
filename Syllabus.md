@@ -10,6 +10,7 @@ Mac: suggested iterm2
 https://iterm2.com/
 
 PC/Linux: Suggested
+putty: https://www.putty.org/
 Cmder: https://cmder.net/
 ZOC ($80.00): https://www.emtec.com/zoc/
 

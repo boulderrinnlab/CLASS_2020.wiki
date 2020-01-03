@@ -70,7 +70,7 @@ wget -I file.txt
 ### cloud computing of the future 
 
 
-'''
+```
 Class Exercise: Each group presents their favorite 'programs' (e.g., grep, awk, sort ls) and the five most useful options from the man page. 
 ```
 

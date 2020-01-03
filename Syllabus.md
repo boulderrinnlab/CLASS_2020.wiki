@@ -183,10 +183,11 @@ PEAKs
 -- let's explore the result output !
 
 
-#Feb 21: Data analysis planning and brainstorming questions to address
+# Feb 21: Data analysis planning and brainstorming questions to address
 
 ```
-Let’s figure out what we want to know about TF regulation on mRNA promoters, lncRNA promoters and LTR promoters 
+Let’s figure out what we want to know about TF regulation on mRNA promoters, 
+lncRNA promoters and LTR promoters 
 ```
 
 IGV install and visualization of ChiPseq results !

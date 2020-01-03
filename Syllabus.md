@@ -228,3 +228,9 @@ Class exercise of how to now compare mRNA, lncRNA and LTR promoter binding prope
 # March 6: Make plan to divide up planned analyses
 
 # March 9-20 : Run R analyses for TF regulation of mRNA 
+
+# March 31- April 20: pRactical
+
+## Can we use data standards and reporducibility to write a paper on our findings?
+Let's set up the Paper-Pository on Git
+

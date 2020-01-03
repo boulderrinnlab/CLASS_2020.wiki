@@ -156,7 +156,7 @@ Recomended reading: Biometry Chapter 4
 
 ```
 
-#Feb 14: Intuitive Statistics II
+# Feb 14: Intuitive Statistics II
 We will go over the most used statistics in the NF-Core ChipSeq container.
 Go over the files and designs and makes sure all groups are ready for run.sh !
 

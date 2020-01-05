@@ -86,13 +86,13 @@ Please take notes on the key rules and regulations — to do and not to do’s !
 
 ## Jan 31: Connect to Fiji 
 
+SFTP / SSH connect via terminal and Filezilla
+Set up SSH key
+Git Push/Pull — precooked class — 
+
 ```
 /Shares/rinn_class/data
 ```
-
-# SFTP / SSH connect via terminal and Filezilla
-# Set up SSH key
-# Git Push/Pull — precooked class — 
 
 ## Feb 3:  Regroup and round off basic unix and git exercises
 

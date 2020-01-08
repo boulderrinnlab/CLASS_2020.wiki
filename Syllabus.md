@@ -24,13 +24,14 @@ https://github.com/
 
 ## January 17: ENCODE data reproducibility and Example datasets
 
+[Lecture 2: Data Reproducibility in Science / Intro to Transcriptional regulation](https://www.lncrna.io/bchm-5631-lectures-info)
+
 ### Overview of Encode / ChIP and Transposons as missing regulatory regions
 https://www.genome.gov/Funded-Programs-Projects/ENCODE-Project-ENCyclopedia-Of-DNA-Elements
 
 ```
 What is a promoter and transcription factor?
 ```
-
 ### Encode Data portal
 https://www.encodeproject.org/search/?type=Experiment&status=released
 #### Go through each category and get familiar — we will specifically be looking at:
@@ -54,9 +55,10 @@ ATOM
 
 ## January 22: Start Organizing Meta Data into “Sample” File 
 
-### We will need to make a file with all the sample information we want
+### We will need to make a file with all the sample information we want (hint ENCODE protal has it all)
 #### First try in excel to understand the column numbers 
 #### Then let’s try putting together a sample file using Awk and Grep
+#### Get FASTQ URLS -- Make a sample sheet !!
 
 ```
 Read chapters 4-5 
@@ -80,6 +82,8 @@ Class Exercise: Each group presents their favorite 'programs' (e.g., grep, awk, 
 ```
 
 ## Jan 27: GITHUB 
+
+[Lecture 3: Gitting GITHUB](https://www.lncrna.io/bchm-5631-lectures-info)
 
 ### Brief Overview of Git 
 ### Everyone set up a Git account  !! 🙂 !!

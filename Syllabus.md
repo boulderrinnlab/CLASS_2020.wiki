@@ -1,5 +1,6 @@
 ## January 13: Introduction and overview of course
 
+[Lecture 1: Introduction and overview](https://www.lncrna.io/bchm-5631-lectures-info)
 
 
 Read Chapters 1-3 for Monday Jan 22

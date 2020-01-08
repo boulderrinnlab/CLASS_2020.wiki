@@ -2,7 +2,6 @@
 
 [Lecture 1: Introduction and overview](https://www.lncrna.io/bchm-5631-lectures-info)
 
-
 Read Chapters 1-3 for Monday Jan 22
 
 ## January 15: Set up terminals and practice examples in Chapters 1-3
@@ -19,6 +18,9 @@ ZOC ($80.00): https://www.emtec.com/zoc/
 
 ### File transfer program: FILEZILLA
 https://filezilla-project.org/
+
+### Github:
+https://github.com/
 
 ## January 17: ENCODE data reproducibility and Example datasets
 

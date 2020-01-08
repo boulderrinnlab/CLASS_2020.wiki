@@ -66,16 +66,25 @@ Read chapters 4-5
 
 ## Jan 24: Let’s go get data !
 
+[Lecture 3: Where does data live in Biology, how do we get it and did we get the right file](https://www.lncrna.io/bchm-5631-lectures-info)
+
 ### We will each go retrieve a ENCODE data file from our sample sheet.
+
+```
+SFTP, SSH, SCP
+```
 
 ```
 wget -I file.txt
 ```
 
+```
+md5sum
+```
+
 ### Lecture on SFTP / Servers / FIJI
 ### Tour with Michael on Fiji 
 ### cloud computing of the future 
-
 
 ```
 Class Exercise: Each group presents their favorite 'programs' (e.g., grep, awk, sort ls) and the five most useful options from the man page. 
@@ -83,11 +92,15 @@ Class Exercise: Each group presents their favorite 'programs' (e.g., grep, awk, 
 
 ## Jan 27: GITHUB 
 
-[Lecture 3: Gitting GITHUB](https://www.lncrna.io/bchm-5631-lectures-info)
+[Lecture 4: Gitting GITHUB](https://www.lncrna.io/bchm-5631-lectures-info)
 
 ### Brief Overview of Git 
 ### Everyone set up a Git account  !! 🙂 !!
 https://github.com/boulderrinnlab/CLASS_2020
+
+```
+Class excercise make a design file by Feb 3
+```
 
 ## Jan 29: IT lecture on Fiji 
 
@@ -105,13 +118,15 @@ Git Push/Pull — precooked class — 
 
 ## Feb 3:  Regroup and round off basic unix and git exercises
 
+```
+Design File presentations
+```
+
 Discuss and catch up on what we have learned about unix and commands etc 
 
 ## Feb 5: NextFlow / nf-core chipseq
 
-```
-Michael lecture on Nextflow and NF-Core utilities 
-```
+[Lecture 5: Flowing with NEXTFlow](https://www.lncrna.io/bchm-5631-lectures-info)
 
 ### Nextflow
 https://www.nextflow.io/
@@ -147,8 +162,17 @@ MACSCallPeak
 Peak QC
 ```
 
-## Feb 10: Regroup on Nextflow, Git, Sample sheet and Design files
+## Feb 10: 
     ### Goal to plan and get ready to run NF-Core ChIP-seq pipeline
+
+Time to do our first data analysis !
+Let's go over some handy principles
+Sbatch
+Screen
+squeue -u 
+scancel
+grep nextflow.out
+
 ```
 Class Exercise: each group present a file format and where in the pipeline it is being executed and what columns and information are contained in the files
 ```
@@ -175,15 +199,9 @@ Go over the files and designs and makes sure all groups are ready for run.sh !
 Class exercise: each group presents a statistical principle and how it is used in NF-CORE ChIPseq 
 ```
 
-## Feb 17: Run.sh
+## Feb 17: Regroup on Nextflow, Git, Sample sheet and Design files
 
-Time to do our first data analysis !
-Let's go over some handy principles
-Sbatch
-Screen
-squeue -u 
-scancel
-grep nextflow.out
+What happened and now what
 
 
 ## Feb 19: What is happening during the run and what are the output files

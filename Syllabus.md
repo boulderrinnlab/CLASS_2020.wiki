@@ -1,5 +1,7 @@
 ## January 13: Introduction and overview of course
 
+
+
 Read Chapters 1-3 for Monday Jan 22
 
 ## January 15: Set up terminals and practice examples in Chapters 1-3

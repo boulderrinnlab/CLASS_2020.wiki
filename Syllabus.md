@@ -4,6 +4,9 @@
 
 Read Chapters 1-3 for Monday Jan 22
 
+[oreilly data scencies](https://--- BOOK LINK on its way --- )
+
+
 ## January 15: Set up terminals and practice examples in Chapters 1-3
 
 ### Terminals:

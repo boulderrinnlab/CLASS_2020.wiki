@@ -17,7 +17,7 @@ https://iterm2.com/
 PC/Linux: Suggested
 putty: https://www.putty.org/
 
-######putty is a clean ssh client available on all terminals in the class room --- many programs needed (e.g., Filezilla are available on class rooom authenikey's
+###### putty is a clean ssh client available on all terminals in the class room --- many programs needed (e.g., Filezilla are available on class rooom authenikey's
 
 Cmder: https://cmder.net/
 ZOC ($80.00): https://www.emtec.com/zoc/

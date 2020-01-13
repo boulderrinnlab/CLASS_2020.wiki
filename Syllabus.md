@@ -19,6 +19,9 @@ putty: https://www.putty.org/
 
 ###### putty is a clean ssh client available on all terminals in the class room --- many programs needed (e.g., Filezilla, cmder ?) are available on class rooom authenikey's
 
+## git-bash: RECOMMENDED 
+http://gitforwindows.org
+
 Cmder: https://cmder.net/
 
 ZOC ($80.00): https://www.emtec.com/zoc/

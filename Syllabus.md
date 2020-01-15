@@ -58,7 +58,7 @@ PC:
 
 ### Command line exercises
 
-[Exercises]()
+[Exercises](https://github.com/boulderrinnlab/CLASS_2020/wiki/Shell-Exercises)
 
 ----
 

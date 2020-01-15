@@ -14,7 +14,6 @@ Read Chapters 1-3 for Monday Jan 22
 Mac: 
 - preferred: (iterm2)[https://iterm2.com/]
 - alternate: (Mac Terminal)[https://support.apple.com/guide/terminal/welcome/mac]
-
 PC: 
 - preferred: (Windows Subsystem for Linux)[https://docs.microsoft.com/en-us/windows/wsl/about]
 - alternate: (Git Bash)[https://gitforwindows.org/]
@@ -23,7 +22,6 @@ PC:
 
 Mac:
 - iterm will work for this!
-
 PC:
 - preferred: [putty](https://www.putty.org/)
 
@@ -33,7 +31,6 @@ PC:
 Mac:
 - preferred: [FileZilla](https://filezilla-project.org/)
 - alternate: [Cyberduck](https://cyberduck.io/)
-
 PC:
 - preferred: [FileZilla](https://filezilla-project.org/)
 
@@ -44,8 +41,8 @@ PC:
 
 ### Github:
 
-- sign up for an account at [github.com](https://github.com/)
-
+- Sign up for an account at [github.com](https://github.com/)
+- You can get lots of deals with the [GitHub student pack](https://education.github.com/pack)
 
 
 ## January 17: ENCODE data reproducibility and Example datasets

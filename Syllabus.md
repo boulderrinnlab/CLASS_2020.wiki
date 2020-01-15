@@ -12,12 +12,12 @@ Read Chapters 1-3 for Monday Jan 22
 ### Terminals:
 
 Mac: 
-- preferred: (iterm2)[https://iterm2.com/]
-- alternate: (Mac Terminal)[https://support.apple.com/guide/terminal/welcome/mac]
+- preferred: [iterm2](https://iterm2.com/)
+- alternate: [Mac Terminal](https://support.apple.com/guide/terminal/welcome/mac)
 
 PC: 
-- preferred: (Windows Subsystem for Linux)[https://docs.microsoft.com/en-us/windows/wsl/about]
-- alternate: (Git Bash)[https://gitforwindows.org/]
+- preferred: [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/about)
+- alternate: [Git Bash](https://gitforwindows.org/)
 
 ### SSH Client:
 

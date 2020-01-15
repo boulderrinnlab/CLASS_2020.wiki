@@ -18,7 +18,7 @@ Mac:
 - alternate: [Mac Terminal](https://support.apple.com/guide/terminal/welcome/mac)
 
 PC: 
-- preferred: [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/about)
+- preferred: [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/about) -- Ubuntu 18.04
 - alternate: [Git Bash](https://gitforwindows.org/)
 
 ### SSH Client:

@@ -7,7 +7,9 @@ Read Chapters 1-3 for Monday Jan 22
 [Bioinformatics Data Skills](http://vincebuffalo.org/book/) by Vince Buffalo
 
 
-## January 15: Set up terminals and practice examples in Chapters 1-3
+## January 15: Set up tools and practice examples in Chapters 1-3
+
+First we will install the following tools, and after that work through some command line exercises.
 
 ### Terminals:
 

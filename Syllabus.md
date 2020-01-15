@@ -49,6 +49,15 @@ PC:
 - Sign up for an account at [github.com](https://github.com/)
 - You can get lots of deals with the [GitHub student pack](https://education.github.com/pack)
 
+### Slack:
+
+- Download [here](https://slack.com/downloads/)
+- Sign up for the class slack [here](https://join.slack.com/t/bchm5631/shared_invite/enQtOTA3MDc5NzU4NDIyLWYyNDFjNmE4ZjM1NGZmOTcyYjMzMDgyOTY1MDUxODAzNTZmYmIyNzBhOTAyMmUzZTkxMjNhZGQ4ZDg5YjQwM2Q)
+
+
+## Command line exercises
+
+
 
 ## January 17: ENCODE data reproducibility and Example datasets
 

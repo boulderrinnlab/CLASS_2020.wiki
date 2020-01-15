@@ -11,26 +11,42 @@ Read Chapters 1-3 for Monday Jan 22
 
 ### Terminals:
 
-Mac: suggested iterm2
-https://iterm2.com/
+Mac: 
+- preferred: (iterm2)[https://iterm2.com/]
+- alternate: (Mac Terminal)[https://support.apple.com/guide/terminal/welcome/mac]
 
-PC/Linux: Suggested
-putty: https://www.putty.org/
+PC: 
+- preferred: (Windows Subsystem for Linux)[https://docs.microsoft.com/en-us/windows/wsl/about]
+- alternate: (Git Bash)[https://gitforwindows.org/]
 
-###### putty is a clean ssh client available on all terminals in the class room --- many programs needed (e.g., Filezilla, cmder ?) are available on class rooom identikey's
+### SSH Client:
 
-## git-bash: RECOMMENDED 
-http://gitforwindows.org
+Mac:
+- iterm will work for this!
 
-Cmder: https://cmder.net/
+PC:
+- preferred: [putty](https://www.putty.org/)
 
-ZOC ($80.00): https://www.emtec.com/zoc/
 
-### File transfer program: FILEZILLA
-https://filezilla-project.org/
+### FTP Client:
+
+Mac:
+- preferred: [FileZilla](https://filezilla-project.org/)
+- alternate: [Cyberduck](https://cyberduck.io/)
+
+PC:
+- preferred: [FileZilla](https://filezilla-project.org/)
+
+### Text Editor:
+
+- preferred: [Atom](https://atom.io/)
+- alternate: [Sublime](https://www.sublimetext.com/)
 
 ### Github:
-https://github.com/
+
+- sign up for an account at [github.com](https://github.com/)
+
+
 
 ## January 17: ENCODE data reproducibility and Example datasets
 

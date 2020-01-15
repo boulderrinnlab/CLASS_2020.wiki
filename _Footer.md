@@ -1,6 +1,6 @@
 (*~*)
 
-#pwd
+
 ```
 Shares/rinn_class/data/
 ```

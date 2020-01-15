@@ -4,7 +4,7 @@
 
 Read Chapters 1-3 for Monday Jan 22
 
-[oreilly data scencies](http://vincebuffalo.org/book/)
+[Bioinformatics Data Skills](http://vincebuffalo.org/book/) by Vince Buffalo
 
 
 ## January 15: Set up terminals and practice examples in Chapters 1-3

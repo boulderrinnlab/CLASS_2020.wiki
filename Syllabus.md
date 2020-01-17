@@ -76,16 +76,15 @@ What is a promoter and transcription factor?
 ### Encode Data portal
 https://www.encodeproject.org/search/?type=Experiment&status=released
 #### Go through each category and get familiar — we will specifically be looking at:
-##### DNA binding / TF-CHIPseq / Released / GRCh38 / K562
+##### DNA binding / TF-CHIPseq / K562 / paired-ended
 ###### Note that the data can be put in carts 
 
 ### Exploring meta data in unix
 Print out meta data 
 ```
 select samples, click columns add control, click on table and then download .tsv 
-
 ```
-Ls, head, tail, cat, awk / grep intro
+ls, head, tail, cat, awk / grep intro
 
 ### Let’s figure out the best way to take notes in “MARK DOWN” !!
 Evernote 

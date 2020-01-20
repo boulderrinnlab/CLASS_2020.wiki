@@ -87,7 +87,7 @@ select samples, click columns add control, click on table and then download .tsv
 ls, head, tail, cat, awk / grep intro
 
 
-## January 22: Start Organizing Meta Data into “Sample” File 
+## January 22: Start Organizing Metadata into “Sample” File 
 
 ### Sorting hat / intro to bash scripts
 

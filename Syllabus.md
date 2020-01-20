@@ -86,19 +86,18 @@ select samples, click columns add control, click on table and then download .tsv
 ```
 ls, head, tail, cat, awk / grep intro
 
-### Let’s figure out the best way to take notes in “MARK DOWN” !!
-Evernote 
-TXT
-ATOM
-
-### markdown annotations
 
 ## January 22: Start Organizing Meta Data into “Sample” File 
 
-### We will need to make a file with all the sample information we want (hint ENCODE protal has it all)
-#### First try in excel to understand the column numbers 
-#### Then let’s try putting together a sample file using Awk and Grep
-#### Get FASTQ URLS -- Make a sample sheet !!
+### Sorting hat / intro to bash scripts
+
+### Taking notes in [Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+
+#### Organize input files for our ChIP-seq pipeline
+
+- We're going to organize our Encode sample info file into a design.csv file indicating the experimental groups and associated fastq files using `awk` and `grep`.
+- We'll also make a file which contains the URLs to retrieve the fastq files from Encode.
+
 
 ```
 Read chapters 4-5 

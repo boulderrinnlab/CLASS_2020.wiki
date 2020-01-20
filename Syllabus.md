@@ -65,7 +65,7 @@ PC:
 
 ## January 17: ENCODE data reproducibility and Example datasets
 
-[Lecture 2: Data Reproducibility in Science / Intro to Transcriptional regulation](https://www.lncrna.io/bchm-5631-lectures-info)
+[Lecture 2: Data Reproducibility in Science / Intro to Transcriptional regulation](https://www.dropbox.com/s/vy5dce3tsmeu4ng/Lecture_2_encode.pdf?dl=0)
 
 ### Overview of Encode / ChIP and Transposons as missing regulatory regions
 https://www.genome.gov/Funded-Programs-Projects/ENCODE-Project-ENCyclopedia-Of-DNA-Elements

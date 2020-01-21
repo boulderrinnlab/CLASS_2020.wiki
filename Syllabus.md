@@ -95,6 +95,8 @@ ls, head, tail, cat, awk / grep intro
 
 #### Organize input files for our ChIP-seq pipeline
 
+- File [URLs from ENCODE](https://www.encodeproject.org/metadata/?type=Experiment&status=released&assay_slims=DNA+binding&assay_title=TF+ChIP-seq&assay_title=TF+ChIP-seq&biosample_ontology.term_name=K562&biosample_ontology.term_name=K562&files.run_type=paired-ended&biosample_ontology.term_name=K562&assay_title=TF+ChIP-seq)
+
 - We're going to organize our Encode sample info file into a design.csv file indicating the experimental groups and associated fastq files using `awk` and `grep`.
 - We'll also make a file which contains the URLs to retrieve the fastq files from Encode.
 

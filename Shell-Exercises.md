@@ -23,3 +23,24 @@ cat passwd
 cd -
 pwd
 ```
+
+
+
+## January 22 Sorting hat 
+
+-- beginner version (JR *~* )
+
+```
+plist=(1 2 3 4 5)
+for i in ${plist[@]}; do
+    echo "$i"
+done > file.txt
+cat file.txt file.txt > file2.txt
+cat file2.txt file.txt > file3.txt
+Tail -n +2 BCHM-5631-800.csv > class.list.txt
+paste -d ' ' file3.txt class.list.txt 
+```
+-- advanced version
+
+
+

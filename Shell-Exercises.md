@@ -50,7 +50,6 @@ awk -F "," '{print $1}' BCHM-5631.csv | tail -n +2 > last_names.txt
 
 num_students=$(cat last_names.txt | wc -l)
 
-#RANDOM=$$
 RANDOM=45208908
 echo -n "" > random_list.txt
 for i in `seq $num_students`

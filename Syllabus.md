@@ -77,10 +77,10 @@ What is a promoter and transcription factor?
 https://www.encodeproject.org/search/?type=Experiment&status=released
 #### Go through each category and get familiar — we will specifically be looking at:
 ##### DNA binding / TF-CHIPseq / K562 / paired-ended
-###### Note that the data can be put in carts 
+
 
 ### Exploring meta data in unix
-Print out meta data 
+Print out metadata 
 ```
 select samples, click columns add control, click on table and then download .tsv 
 ```

@@ -42,5 +42,27 @@ paste -d ' ' file3.txt class.list.txt
 ```
 -- advanced version
 
+#!/bin/bash
+
+awk -F "," '{print $1}' BCHM-5631.csv | tail -n +2 > last_names.txt
+
+num_students=$(cat last_names.txt | wc -l)
+
+#RANDOM=$$
+RANDOM=45208908
+echo -n "" > random_list.txt
+for i in `seq $num_students`
+do
+	echo $RANDOM >> random_list.txt
+done
+
+paste -d',' random_list.txt last_names.txt > last_w_random.txt
+
+sort -t" " -n -k2 last_w_random.txt > last_sorted.txt
+
+awk ' {print;} NR %3 == 0 { print ""; }' last_sorted.txt
+
+---
+
 
 

@@ -106,9 +106,9 @@ Use ls, head, tail, cat, awk / grep to explore this metadata table.
 Read chapters 4-5 
 ```
 
-## Jan 24: Let’s go get data !
+## Jan 24: Let’s go get data!
 
-[Lecture 3: Where does data live in Biology, how do we get it and did we get the right file](https://www.lncrna.io/bchm-5631-lectures-info)
+[Lecture 3: Where does data live in Biology, how do we get it, and did we get the right file?](https://www.lncrna.io/bchm-5631-lectures-info)
 
 ### We will each go retrieve a ENCODE data file from our sample sheet.
 

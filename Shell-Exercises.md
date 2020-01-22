@@ -46,9 +46,9 @@ paste -d ' ' file3.txt class.list.txt
 ```
 #!/bin/bash
 
-awk -F "," '{print $1}' BCHM-5631.csv | tail -n +2 > last_names.txt
+awk -F "," '{print $1}' bchm_5631_enrollment.csv | tail -n +2 > names.txt
 
-num_students=$(cat last_names.txt | wc -l)
+num_students=$(cat names.txt | wc -l)
 
 RANDOM=45208908
 echo -n "" > random_list.txt
@@ -57,11 +57,11 @@ do
 	echo $RANDOM >> random_list.txt
 done
 
-paste -d',' random_list.txt last_names.txt > last_w_random.txt
+paste -d',' random_list.txt names.txt > names_w_random.txt
 
-sort -t" " -n -k2 last_w_random.txt > last_sorted.txt
+sort -t" " -n -k2 names_w_random.txt > names_sorted.txt
 
-awk ' {print;} NR %3 == 0 { print ""; }' last_sorted.txt
+awk '{print} NR %3 == 0 { print "" }' names_sorted.txt
 ```
 ---
 

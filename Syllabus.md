@@ -79,12 +79,12 @@ https://www.encodeproject.org/search/?type=Experiment&status=released
 ##### DNA binding / TF-CHIPseq / K562 / paired-ended
 
 
-### Exploring meta data in unix
-Print out metadata 
+### Exploring metadata in unix
+
 ```
 select samples, click columns add control, click on table and then download .tsv 
 ```
-ls, head, tail, cat, awk / grep intro
+Use ls, head, tail, cat, awk / grep to explore this metadata table.
 
 
 ## January 22: Start organizing metadata for data retrieval
@@ -93,7 +93,7 @@ ls, head, tail, cat, awk / grep intro
 
 ### Taking notes in [Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 
-#### Organize input files for our ChIP-seq pipeline
+### Organize input files for our ChIP-seq pipeline
 
 - In addition to the sample-level metadata you retrieved last time, download this table of [file-level metadata from ENCODE](https://www.encodeproject.org/metadata/?type=Experiment&status=released&assay_slims=DNA+binding&assay_title=TF+ChIP-seq&assay_title=TF+ChIP-seq&biosample_ontology.term_name=K562&biosample_ontology.term_name=K562&files.run_type=paired-ended&biosample_ontology.term_name=K562&assay_title=TF+ChIP-seq)
 

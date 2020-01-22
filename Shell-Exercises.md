@@ -24,9 +24,7 @@ cd -
 pwd
 ```
 
-
-
-## January 22 Sorting hat 
+# January 22 Sorting hat 
 
 ---
 ### beginner version (JR *~* )
@@ -38,8 +36,7 @@ for i in ${plist[@]}; do
 done > file.txt
 cat file.txt file.txt > file2.txt
 cat file2.txt file.txt > file3.txt
-Tail -n +2 BCHM-5631-800.csv > class.list.txt
-paste -d ' ' file3.txt class.list.txt 
+paste -d ' ' file3.txt bchm.csv 
 ```
 ---
 ### advanced version

@@ -87,7 +87,7 @@ select samples, click columns add control, click on table and then download .tsv
 ls, head, tail, cat, awk / grep intro
 
 
-## January 22: Start Organizing Metadata into “Sample” File 
+## January 22: Start organizing metadata for data retrieval
 
 ### Sorting hat / intro to bash scripts
 
@@ -95,9 +95,10 @@ ls, head, tail, cat, awk / grep intro
 
 #### Organize input files for our ChIP-seq pipeline
 
-- File [URLs from ENCODE](https://www.encodeproject.org/metadata/?type=Experiment&status=released&assay_slims=DNA+binding&assay_title=TF+ChIP-seq&assay_title=TF+ChIP-seq&biosample_ontology.term_name=K562&biosample_ontology.term_name=K562&files.run_type=paired-ended&biosample_ontology.term_name=K562&assay_title=TF+ChIP-seq)
+- In addition to the sample-level metadata you retrieved last time, download this table of [file-level metadata from ENCODE](https://www.encodeproject.org/metadata/?type=Experiment&status=released&assay_slims=DNA+binding&assay_title=TF+ChIP-seq&assay_title=TF+ChIP-seq&biosample_ontology.term_name=K562&biosample_ontology.term_name=K562&files.run_type=paired-ended&biosample_ontology.term_name=K562&assay_title=TF+ChIP-seq)
 
-- We're going to organize our Encode sample info file into a design.csv file indicating the experimental groups and associated fastq files using `awk` and `grep`.
+- As a group, choose two transcription factors that you would like to analyze.
+- We're going to subset and organize our metadata file to include just those files that you would like to download and the columns that will be useful to you using `awk` and `grep`.
 - We'll also make a file which contains the URLs to retrieve the fastq files from Encode.
 
 

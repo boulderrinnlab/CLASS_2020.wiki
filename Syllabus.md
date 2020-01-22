@@ -97,7 +97,7 @@ Use ls, head, tail, cat, awk / grep to explore this metadata table.
 
 - In addition to the sample-level metadata you retrieved last time, download this table of [file-level metadata from ENCODE](https://www.encodeproject.org/metadata/?type=Experiment&status=released&assay_slims=DNA+binding&assay_title=TF+ChIP-seq&assay_title=TF+ChIP-seq&biosample_ontology.term_name=K562&biosample_ontology.term_name=K562&files.run_type=paired-ended&biosample_ontology.term_name=K562&assay_title=TF+ChIP-seq)
 
-- As a group, choose two transcription factors that you would like to analyze.
+- As a group, choose one transcription factors that you would like to analyze.
 - We're going to subset and organize our metadata file to include just those files that you would like to download and the columns that will be useful to you using `awk` and `grep`.
 - We'll also make a file which contains the URLs to retrieve the fastq files from Encode.
 

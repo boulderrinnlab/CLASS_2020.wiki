@@ -24,7 +24,7 @@ cd -
 pwd
 ```
 
-# January 22 Sorting hat 
+###### January 22 Sorting hat 
 
 ---
 ### beginner version (JR *~* )

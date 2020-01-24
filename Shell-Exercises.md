@@ -62,5 +62,18 @@ awk '{print} NR %3 == 0 { print "" }' names_sorted.txt
 ```
 ---
 
+## Share data across computers
+Goal: connect to another computer and copy a file from it.
+
+```
+ssh
+scp 
+hostname
+whoami 
+```
+
+## All your data are belong to us
+Goal: Make a for loop to grab all TFs with script from todays class
+
 
 

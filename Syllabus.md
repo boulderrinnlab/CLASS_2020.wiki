@@ -117,7 +117,7 @@ SFTP, SSH, SCP
 ```
 
 ```
-wget -I file.txt
+wget -i file.txt
 ```
 
 ```

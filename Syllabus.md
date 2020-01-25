@@ -134,10 +134,9 @@ Class Exercises:
 - [ ] Create a git repository and commit some changes
 - [ ] Create one GitHub repository per group and commit your sample sheet script
 
-Homework / Ongoing exercise:
-
-- [ ] Make a design file by Feb 3
-
+```
+Make a design file by Feb 3
+```
 
 ## Jan 29: IT lecture on Fiji 
 

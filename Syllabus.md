@@ -134,6 +134,12 @@ Class Exercises:
 - [ ] Create a git repository and commit some changes
 - [ ] Create one GitHub repository per group and commit your sample sheet script
 
+### Beyond the samplesheet
+
+We're going to create a file that matches the ChIP samples to their control samples. The [format of this file](https://github.com/nf-core/chipseq/blob/master/docs/usage.md#--input) is specified by the pipeline that we will be running. 
+
+This will be a comma separated file with the following columns: `group,replicate,fastq_1,fastq_2,antibody,control`
+
 ```
 Make a design file by Feb 3
 ```

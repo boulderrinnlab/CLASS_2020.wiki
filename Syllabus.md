@@ -124,27 +124,33 @@ wget -I file.txt
 md5sum
 ```
 
-### Lecture on SFTP / Servers / FIJI
-### Tour with Michael on Fiji 
-### cloud computing of the future 
+
+
+## Jan 27: git & GitHub 
+
+[Lecture 4: git & gitting GitHub](https://www.lncrna.io/bchm-5631-lectures-info)
+
+```
+Class Exercise: 
+[] Create a git repository and commit some changes
+[] Create one GitHub repository per group and commit your sample sheet script
+```
+
+```
+Class exercise make a design file by Feb 3
+```
+
+## Jan 29: IT lecture on Fiji 
+
 
 ```
 Class Exercise: Each group presents their favorite 'programs' (e.g., grep, awk, sort ls) and the five most useful options from the man page. 
 ```
 
-## Jan 27: GITHUB 
+### Lecture on SFTP / Servers / FIJI
+### Tour with Michael on Fiji 
+### cloud computing of the future 
 
-[Lecture 4: Gitting GITHUB](https://www.lncrna.io/bchm-5631-lectures-info)
-
-### Brief Overview of Git 
-### Everyone set up a Git account  !! 🙂 !!
-https://github.com/boulderrinnlab/CLASS_2020
-
-```
-Class excercise make a design file by Feb 3
-```
-
-## Jan 29: IT lecture on Fiji 
 
 Please take notes on the key rules and regulations — to do and not to do’s !
 

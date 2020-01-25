@@ -128,7 +128,7 @@ md5sum
 
 ## Jan 27: git & GitHub 
 
-[Lecture 4: git & gitting GitHub](https://www.lncrna.io/bchm-5631-lectures-info)
+[Lecture 4: git & gitting GitHub](https://www.dropbox.com/s/jzbzilw7d5u14t4/Lecture_4_git.pdf?dl=0)
 
 ```
 Class Exercise: 

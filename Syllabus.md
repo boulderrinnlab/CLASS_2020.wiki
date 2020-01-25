@@ -108,7 +108,7 @@ Read chapters 4-5
 
 ## Jan 24: Let’s go get data!
 
-[Lecture 3: Where does data live in Biology, how do we get it, and did we get the right file?](https://www.lncrna.io/bchm-5631-lectures-info)
+[Lecture 3: Where does data live in Biology, how do we get it, and did we get the right file?](https://www.dropbox.com/s/wmn840fnp2c8yyw/Lecture_3_data_retrieval.pdf?dl=0)
 
 ### We will each go retrieve a ENCODE data file from our sample sheet.
 

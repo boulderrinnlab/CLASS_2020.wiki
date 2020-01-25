@@ -130,26 +130,17 @@ md5sum
 
 [Lecture 4: git & gitting GitHub](https://www.dropbox.com/s/jzbzilw7d5u14t4/Lecture_4_git.pdf?dl=0)
 
-```
-Class Exercise: 
+
+Class Exercises: 
 [] Create a git repository and commit some changes
 [] Create one GitHub repository per group and commit your sample sheet script
-```
+
 
 ```
 Class exercise make a design file by Feb 3
 ```
 
 ## Jan 29: IT lecture on Fiji 
-
-
-```
-Class Exercise: Each group presents their favorite 'programs' (e.g., grep, awk, sort ls) and the five most useful options from the man page. 
-```
-
-### Lecture on SFTP / Servers / FIJI
-### Tour with Michael on Fiji 
-### cloud computing of the future 
 
 
 Please take notes on the key rules and regulations — to do and not to do’s !

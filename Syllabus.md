@@ -132,8 +132,8 @@ md5sum
 
 
 Class Exercises: 
-[] Create a git repository and commit some changes
-[] Create one GitHub repository per group and commit your sample sheet script
+- [ ] Create a git repository and commit some changes
+- [ ] Create one GitHub repository per group and commit your sample sheet script
 
 
 ```

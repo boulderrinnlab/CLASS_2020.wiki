@@ -142,7 +142,7 @@ THESE ARE THE REQUIRED COLUMNS FOR THE SAMPLE SHEET
  `group,replicate,fastq_1,fastq_2,antibody,control`
 
 ```
-Make a design file by Friday January 31 for you TF
+Make a design file by Friday January 31 for your TF
 
 group,replicate,fastq_1,fastq_2,antibody,control
 ```
@@ -165,11 +165,15 @@ Please take notes on the key rules and regulations — to do and not to do’s !
 /Shares/rinn_class/data
 ```
 
-## Feb 3:  Regroup and round off basic unix and git exercises
-
 ```
 Design File presentations
 ```
+
+## Feb 3:  Regroup and round off basic unix and git exercises
+
+- Get fastq's for your TF
+- md5sum -c
+- Go over class design file
 
 Discuss and catch up on what we have learned about unix and commands etc 
 

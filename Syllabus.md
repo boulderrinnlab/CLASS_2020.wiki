@@ -146,6 +146,9 @@ Make a design file by Feb 3
 
 ## Jan 29: IT lecture on Fiji 
 
+### Tour of Fiji data center
+
+- Meet at [Space Sciences](https://goo.gl/maps/E9Lsf9jQbPxy2bDF7)
 
 Please take notes on the key rules and regulations — to do and not to do’s !
 

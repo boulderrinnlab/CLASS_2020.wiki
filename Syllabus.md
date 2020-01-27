@@ -138,10 +138,13 @@ Class Exercises:
 
 We're going to create a file that matches the ChIP samples to their control samples. The [format of this file](https://github.com/nf-core/chipseq/blob/master/docs/usage.md#--input) is specified by the pipeline that we will be running. 
 
-This will be a comma separated file with the following columns: `group,replicate,fastq_1,fastq_2,antibody,control`
+THESE ARE THE REQUIRED COLUMNS FOR THE SAMPLE SHEET
+ `group,replicate,fastq_1,fastq_2,antibody,control`
 
 ```
-Make a design file by Feb 3
+Make a design file by Friday January 31 for you TF
+
+group,replicate,fastq_1,fastq_2,antibody,control
 ```
 
 ## Jan 29: IT lecture on Fiji 

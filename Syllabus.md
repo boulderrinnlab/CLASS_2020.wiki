@@ -138,21 +138,20 @@ Class Exercises:
 
 We're going to create a file that matches the ChIP samples to their control samples. The [format of this file](https://github.com/nf-core/chipseq/blob/master/docs/usage.md#--input) is specified by the pipeline that we will be running. 
 
-THESE ARE THE REQUIRED COLUMNS FOR THE SAMPLE SHEET
+THESE ARE THE REQUIRED COLUMNS FOR THE DESIGN FILE
  `group,replicate,fastq_1,fastq_2,antibody,control (**** fastq1 and fastq2 URLS ****)`
 
 ```
 Make a design file by Friday January 31 for your TF
-
-group,replicate,fastq_1,fastq_2,antibody,control
+```
 
 ## Hint: this maybe easiest in excel. Look up file accession number for YTF. Then look for "paired with" you will see a new File accession number -- that needs to be in your control column.
 
 ## If your "paired with" identifier is not in the sample sheet (Jan 22 lecture notes) -- then go to encode portal and find it :) 
 
-## Advanced exercise : Script this in bash (going to need a few greps :)
+## Advanced exercise : Script this in bash (going to need a few greps & joins :)
 
-```
+
 
 
 ## Jan 29: IT lecture on Fiji 

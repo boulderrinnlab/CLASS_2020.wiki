@@ -151,7 +151,7 @@ group,replicate,fastq_1,fastq_2,antibody,control
 
 ### Tour of Fiji data center
 
-- Meet at [Space Sciences](https://goo.gl/maps/E9Lsf9jQbPxy2bDF7)
+- Meet at [Space Sciences](https://www.google.com/maps/place/Space+Science/@40.0109475,-105.2459054,18z/data=!4m5!3m4!1s0x0:0xe07ccb1424a4954e!8m2!3d40.0117958!4d-105.2457324?shorturl=1)
 
 Please take notes on the key rules and regulations — to do and not to do’s !
 

@@ -145,11 +145,9 @@ THESE ARE THE REQUIRED COLUMNS FOR THE DESIGN FILE
 Make a design file by Friday January 31 for your TF
 ```
 
-## Hint: this maybe easiest in excel. Look up file accession number for YTF. Then look for "paired with" you will see a new File accession number -- that needs to be in your control column.
-
-## If your "paired with" identifier is not in the sample sheet (Jan 22 lecture notes) -- then go to encode portal and find it :) 
-
-## Advanced exercise : Script this in bash (going to need a few greps & joins :)
+- Hint: this maybe easiest in excel. Look up file accession number for YTF. Then look for "paired with" you will see a new File accession number -- that needs to be in your control column.
+- If your "paired with" identifier is not in the sample sheet (Jan 22 lecture notes) -- then go to encode portal and find it :) 
+- Advanced exercise : Script this in bash (going to need a few greps & joins :)
 
 
 

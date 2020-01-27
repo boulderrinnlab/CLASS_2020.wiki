@@ -157,9 +157,9 @@ Please take notes on the key rules and regulations — to do and not to do’s !
 
 ## Jan 31: Connect to Fiji 
 
-SFTP / SSH connect via terminal and Filezilla
-Set up SSH key
-Git Push/Pull — precooked class — 
+- Layout of class directories -- where will you be doing work?
+- Get a local git repo -- set up ssh key for fiji-GitHub
+- Moving files to and from fiji
 
 ```
 /Shares/rinn_class/data

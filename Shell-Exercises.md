@@ -76,4 +76,19 @@ whoami
 Goal: Make a for loop to grab all TFs with script from todays class
 
 
+## SSH Key connect for Git
+
+```
+#Generating a shh key to login 
+
+Cd .ssh
+
+Ssh-keygen -t rsa
+#RSA crypto algo
+
+#id_rsa private key
+#id_rsa.pub public key
+
+Cat id_rsa.pub
+```
 

@@ -179,6 +179,7 @@ Design File presentations
 - Get fastq's for your TF
 - md5sum -c
 - Go over class design file
+- SCREEN command 
 
 Discuss and catch up on what we have learned about unix and commands etc 
 

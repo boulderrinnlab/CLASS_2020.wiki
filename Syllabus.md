@@ -1,3 +1,184 @@
+
+## Jan 29: IT lecture on Fiji 
+
+### Tour of Fiji data center
+
+- Meet at [Space Sciences](https://www.google.com/maps/place/Space+Science/@40.0109475,-105.2459054,18z/data=!4m5!3m4!1s0x0:0xe07ccb1424a4954e!8m2!3d40.0117958!4d-105.2457324?shorturl=1)
+
+Please take notes on the key rules and regulations — to do and not to do’s !
+
+## Jan 31: Connect to Fiji 
+
+- Layout of class directories -- where will you be doing work?
+- Get a local git repo -- set up ssh key for fiji-GitHub
+- Moving files to and from fiji
+
+```
+/Shares/rinn_class/data
+```
+```
+scratch/users/Identikey
+```
+```
+Design File presentations
+```
+
+## Feb 3:  Regroup and round off basic unix and git exercises
+
+- Get fastq's for your TF
+- md5sum -c
+- Go over class design file
+- SCREEN (screen list / ctr-d /ctrl-a)
+- SLURM
+
+Discuss and catch up on what we have learned about unix and commands etc 
+
+## Feb 5: NextFlow / nf-core chipseq
+
+[Lecture 5: Flowing with NEXTFlow](https://www.lncrna.io/bchm-5631-lectures-info)
+
+### Nextflow
+https://www.nextflow.io/
+
+### NF-CORE
+https://nf-co.re/
+
+Read basic documentation and install nextflow in your path !
+
+## Feb 7: NextFlow / nf-core chipseq
+
+### Set up design and sample files — folder structures — Run.sh    
+sbatch run.sh
+squeue -u X000
+scancel jobid
+
+### Familiarize yourself and take notes on file types
+
+```
+https://www.encodeproject.org/help/file-formats/
+```
+##Read next flow documentation and example nextflow.out 
+
+```
+Homework google the programs used in nextflow.out    
+Fastqc
+TimaGalore
+BWAMem
+SortBAM
+MergeBAM
+BigWig
+MACSCallPeak
+Peak QC
+```
+
+>> Present two programs per group (one must BWAmem)
+
+## Feb 10: 
+    ### Goal to plan and get ready to run NF-Core ChIP-seq pipeline
+
+Time to do our first data analysis !
+Let's go over some handy principles
+Sbatch
+Screen
+squeue -u 
+scancel
+grep nextflow.out
+
+```
+Class Exercise: each group present a file format and where in the pipeline it is being executed and what columns and information are contained in the files
+```
+
+## Feb 12: Intuitive statistics I
+
+Lets cover some of the basic statistics being used in the NF-Core Chip-Seq pipeline.
+
+Parametric -vs- NonParametric data
+Probability Distributions: Poisson, Binomial, HyperGeometric, negative binomial, logarithmic 
+T-test, anova, wilcox/fisher, Kolmogorov–Smirnov test
+Scan statistics, False Discovery rate, EfECt SiZe
+
+```
+Recomended reading: Biometry Chapter 4
+
+```
+
+## Feb 14: Intuitive Statistics II
+We will go over the most used statistics in the NF-Core ChipSeq container.
+Go over the files and designs and makes sure all groups are ready for run.sh !
+
+```
+Class exercise: each group presents a statistical principle and how it is used in NF-CORE ChIPseq 
+```
+
+## Feb 17: Regroup on Nextflow, Git, Sample sheet and Design files
+
+What happened and now what
+
+
+## Feb 19: What is happening during the run and what are the output files
+BAM
+BIGWIG
+IGV
+PEAKs
+-- let's explore the result output !
+
+
+## Feb 21: Data analysis planning and brainstorming questions to address
+
+```
+Let’s figure out what we want to know about TF regulation on mRNA promoters, 
+lncRNA promoters and LTR promoters 
+```
+
+IGV install and visualization of ChiPseq results !
+
+## Feb 24: R and Data analysis visualization 
+
+Intro to R 
+Install R, discuss some basics commands.
+Intro to Rviz
+Chipseeker install 
+
+```
+Good R tutorial:
+https://www.youtube.com/watch?v=fDRa82lxzaU
+```
+
+## Feb 26: ChIPSeeker I -- Setting up R to make first plots of Chip-Seq results
+Meta plots of all promoters
+
+```
+Read Chipseeker documentation 
+```
+
+## Feb 28: ChiPSeeker II -- Setting up R to make first plots of Chip-Seq results
+Meta plots of all promoters
+    #####Do all DNA binding proteins have the same pattern?
+    #####Digging into ChipSeeker
+
+## March 2: ChipSeeker III -- Polishing results
+Finalizing first analyses
+
+```
+Class exercise of how to now compare mRNA, lncRNA and LTR promoter binding properties
+```
+
+## March 4: Group Data presentation : suggestions for future experiments
+
+## March 6: Make plan to divide up planned analyses
+
+## March 9-20 : Run R analyses for TF regulation of mRNA 
+
+## March 31- April 20: pRactical
+
+```
+Can we use data standards and reporducibility to write a paper on our findings?
+Let's set up the Paper-Pository on Git
+```
+
+
++++++++++++++++++++++++
+
 ## January 13: Introduction and overview of course
 
 [Lecture 1: Introduction and overview](https://www.lncrna.io/bchm-5631-lectures-info)
@@ -151,177 +332,5 @@ Make a design file by Friday January 31 for your TF
 
 
 
-
-## Jan 29: IT lecture on Fiji 
-
-### Tour of Fiji data center
-
-- Meet at [Space Sciences](https://www.google.com/maps/place/Space+Science/@40.0109475,-105.2459054,18z/data=!4m5!3m4!1s0x0:0xe07ccb1424a4954e!8m2!3d40.0117958!4d-105.2457324?shorturl=1)
-
-Please take notes on the key rules and regulations — to do and not to do’s !
-
-## Jan 31: Connect to Fiji 
-
-- Layout of class directories -- where will you be doing work?
-- Get a local git repo -- set up ssh key for fiji-GitHub
-- Moving files to and from fiji
-
-```
-/Shares/rinn_class/data
-```
-
-```
-Design File presentations
-```
-
-## Feb 3:  Regroup and round off basic unix and git exercises
-
-- Get fastq's for your TF
-- md5sum -c
-- Go over class design file
-- SCREEN command 
-
-Discuss and catch up on what we have learned about unix and commands etc 
-
-## Feb 5: NextFlow / nf-core chipseq
-
-[Lecture 5: Flowing with NEXTFlow](https://www.lncrna.io/bchm-5631-lectures-info)
-
-### Nextflow
-https://www.nextflow.io/
-
-### NF-CORE
-https://nf-co.re/
-
-Read basic documentation and install nextflow in your path !
-
-## Feb 7: NextFlow / nf-core chipseq
-
-### Set up design and sample files — folder structures — Run.sh    
-sbatch run.sh
-squeue -u X000
-scancel jobid
-
-### Familiarize yourself and take notes on file types
-
-```
-https://www.encodeproject.org/help/file-formats/
-```
-##Read next flow documentation and example nextflow.out 
-
-```
-Homework google the programs used in nextflow.out    
-Fastqc
-TimaGalore
-BWAMem
-SortBAM
-MergeBAM
-BigWig
-MACSCallPeak
-Peak QC
-```
-
-## Feb 10: 
-    ### Goal to plan and get ready to run NF-Core ChIP-seq pipeline
-
-Time to do our first data analysis !
-Let's go over some handy principles
-Sbatch
-Screen
-squeue -u 
-scancel
-grep nextflow.out
-
-```
-Class Exercise: each group present a file format and where in the pipeline it is being executed and what columns and information are contained in the files
-```
-
-## Feb 12: Intuitive statistics I
-
-Lets cover some of the basic statistics being used in the NF-Core Chip-Seq pipeline.
-
-Parametric -vs- NonParametric data
-Probability Distributions: Poisson, Binomial, HyperGeometric, negative binomial, logarithmic 
-T-test, anova, wilcox/fisher, Kolmogorov–Smirnov test
-Scan statistics, False Discovery rate, EfECt SiZe
-
-```
-Recomended reading: Biometry Chapter 4
-
-```
-
-## Feb 14: Intuitive Statistics II
-We will go over the most used statistics in the NF-Core ChipSeq container.
-Go over the files and designs and makes sure all groups are ready for run.sh !
-
-```
-Class exercise: each group presents a statistical principle and how it is used in NF-CORE ChIPseq 
-```
-
-## Feb 17: Regroup on Nextflow, Git, Sample sheet and Design files
-
-What happened and now what
-
-
-## Feb 19: What is happening during the run and what are the output files
-BAM
-BIGWIG
-IGV
-PEAKs
--- let's explore the result output !
-
-
-## Feb 21: Data analysis planning and brainstorming questions to address
-
-```
-Let’s figure out what we want to know about TF regulation on mRNA promoters, 
-lncRNA promoters and LTR promoters 
-```
-
-IGV install and visualization of ChiPseq results !
-
-## Feb 24: R and Data analysis visualization 
-
-Intro to R 
-Install R, discuss some basics commands.
-Intro to Rviz
-Chipseeker install 
-
-```
-Good R tutorial:
-https://www.youtube.com/watch?v=fDRa82lxzaU
-```
-
-## Feb 26: ChIPSeeker I -- Setting up R to make first plots of Chip-Seq results
-Meta plots of all promoters
-
-```
-Read Chipseeker documentation 
-```
-
-## Feb 28: ChiPSeeker II -- Setting up R to make first plots of Chip-Seq results
-Meta plots of all promoters
-    #####Do all DNA binding proteins have the same pattern?
-    #####Digging into ChipSeeker
-
-## March 2: ChipSeeker III -- Polishing results
-Finalizing first analyses
-
-```
-Class exercise of how to now compare mRNA, lncRNA and LTR promoter binding properties
-```
-
-## March 4: Group Data presentation : suggestions for future experiments
-
-## March 6: Make plan to divide up planned analyses
-
-## March 9-20 : Run R analyses for TF regulation of mRNA 
-
-## March 31- April 20: pRactical
-
-```
-Can we use data standards and reporducibility to write a paper on our findings?
-Let's set up the Paper-Pository on Git
-```
 
 

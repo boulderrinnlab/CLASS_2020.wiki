@@ -23,13 +23,19 @@ scratch/users/Identikey
 Design File presentations
 ```
 
-## Feb 3:  Regroup and round off basic unix and git exercises
+## Feb 3: Set up Fiji to get ready to run nextflow
 
 - Get fastq's for your TF
 - md5sum -c
 - Go over class design file
 - SCREEN (screen list / ctr-d /ctrl-a)
 - SLURM
+
+```
+exchange design files to have a total of 3 TFs (e.g., collaborate with another group)
+-SCP or ideally git 
+```
+
 
 Discuss and catch up on what we have learned about unix and commands etc 
 
@@ -57,7 +63,7 @@ scancel jobid
 ```
 https://www.encodeproject.org/help/file-formats/
 ```
-##Read next flow documentation and example nextflow.out 
+Read next flow documentation and example nextflow.out 
 
 ```
 Homework google the programs used in nextflow.out    

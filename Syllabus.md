@@ -4,22 +4,22 @@
 - Get a local git repo -- set up ssh key for fiji-GitHub
 - Moving files to and from fiji
 
-#HOME : Data you really want to keep and back up not intermediate analyses
+### HOME : Data you really want to keep and back up not intermediate analyses
 ```
 /Users/<identikey>
 ```
 
-#Scratch: THe wild west no limits (within reason) here is where we will start doing analysis and set up git etc.
+### Scratch: THe wild west no limits (within reason) here is where we will start doing analysis and set up git etc.
 ```
 scratch/Users/<identikey>
 ```
 
-# Folder to submit final files/analysis -- more later
+### Folder to submit final files/analysis -- more later
 ```
 /Shares/rinn_class/students/<identikey>
 ```
 
-# The precooked class
+### The precooked class
 ```
 /Shares/rinn_class/data
 ```

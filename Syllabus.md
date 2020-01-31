@@ -7,6 +7,7 @@
 #HOME : Data you really want to keep and back up not intermediate analyses
 ```
 /Users/<identikey>
+```
 
 #Scratch: THe wild west no limits (within reason) here is where we will start doing analysis and set up git etc.
 ```

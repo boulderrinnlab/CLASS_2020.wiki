@@ -1,12 +1,3 @@
-
-## Jan 29: IT lecture on Fiji 
-
-### Tour of Fiji data center
-
-- Meet at [Space Sciences](https://www.google.com/maps/place/Space+Science/@40.0109475,-105.2459054,18z/data=!4m5!3m4!1s0x0:0xe07ccb1424a4954e!8m2!3d40.0117958!4d-105.2457324?shorturl=1)
-
-Please take notes on the key rules and regulations — to do and not to do’s !
-
 ## Jan 31: Connect to Fiji 
 
 - Layout of class directories -- where will you be doing work?
@@ -17,7 +8,10 @@ Please take notes on the key rules and regulations — to do and not to do’s !
 /Shares/rinn_class/data
 ```
 ```
-scratch/users/Identikey
+scratch/Users/<identikey>
+```
+```
+/Shares/rinn_class/students/<identikey>
 ```
 ```
 Design File presentations
@@ -335,6 +329,17 @@ Make a design file by Friday January 31 for your TF
 - Hint: this maybe easiest in excel. Look up file accession number for YTF. Then look for "paired with" you will see a new File accession number -- that needs to be in your control column.
 - If your "paired with" identifier is not in the sample sheet (Jan 22 lecture notes) -- then go to encode portal and find it :) 
 - Advanced exercise : Script this in bash (going to need a few greps & joins :)
+
+
+
+
+## Jan 29: IT lecture on Fiji 
+
+### Tour of Fiji data center
+
+- Meet at [Space Sciences](https://www.google.com/maps/place/Space+Science/@40.0109475,-105.2459054,18z/data=!4m5!3m4!1s0x0:0xe07ccb1424a4954e!8m2!3d40.0117958!4d-105.2457324?shorturl=1)
+
+Please take notes on the key rules and regulations — to do and not to do’s !
 
 
 

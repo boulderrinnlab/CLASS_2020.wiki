@@ -51,7 +51,7 @@ Discuss and catch up on what we have learned about unix and commands etc
 
 ## Feb 5: NextFlow / nf-core chipseq
 
-[Lecture 5: Flowing with NEXTFlow](https://www.lncrna.io/bchm-5631-lectures-info)
+[Lecture 5: Flowing with NEXTFlow](https://www.dropbox.com/s/tmwqn92221apig2/Lecture_5_Nextflow.key.pdf?dl=0)
 
 ### Nextflow
 https://www.nextflow.io/

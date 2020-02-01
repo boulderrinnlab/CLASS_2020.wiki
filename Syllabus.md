@@ -1,38 +1,3 @@
-## Jan 31: Connect to Fiji 
-
-- Layout of class directories -- where will you be doing work?
-- Get a local git repo -- set up ssh key for fiji-GitHub
-- Moving files to and from fiji
-
-### HOME : Data you really want to keep and back up not intermediate analyses
-```
-/Users/<identikey>
-```
-
-### Scratch: THe wild west no limits (within reason) here is where we will start doing analysis and set up git etc.
-```
-scratch/Users/<identikey>
-```
-
-### Folder to submit final files/analysis -- more later
-```
-/Shares/rinn_class/students/<identikey>
-```
-
-### The precooked class
-```
-/Shares/rinn_class/data
-```
-
-```
-Design File presentations
-```
-
-```
-rsync
-```
-
-
 ## Feb 3: Set up Fiji to get ready to run nextflow
 
 - Get fastq's for your TF
@@ -356,6 +321,43 @@ Make a design file by Friday January 31 for your TF
 - Meet at [Space Sciences](https://www.google.com/maps/place/Space+Science/@40.0109475,-105.2459054,18z/data=!4m5!3m4!1s0x0:0xe07ccb1424a4954e!8m2!3d40.0117958!4d-105.2457324?shorturl=1)
 
 Please take notes on the key rules and regulations — to do and not to do’s !
+
+
+## Jan 31: Connect to Fiji 
+
+- Layout of class directories -- where will you be doing work?
+- Get a local git repo -- set up ssh key for fiji-GitHub
+- Moving files to and from fiji
+
+### HOME : Data you really want to keep and back up not intermediate analyses
+```
+/Users/<identikey>
+```
+
+### Scratch: THe wild west no limits (within reason) here is where we will start doing analysis and set up git etc.
+```
+scratch/Users/<identikey>
+```
+
+### Folder to submit final files/analysis -- more later
+```
+/Shares/rinn_class/students/<identikey>
+```
+
+### The precooked class
+```
+/Shares/rinn_class/data
+```
+
+```
+Design File presentations
+```
+
+```
+rsync
+```
+
+
 
 
 

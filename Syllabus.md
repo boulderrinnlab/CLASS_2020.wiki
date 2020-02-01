@@ -18,13 +18,11 @@ Discuss and catch up on what we have learned about unix and commands etc
 
 [Lecture 5: Flowing with NEXTFlow](https://www.dropbox.com/s/tmwqn92221apig2/Lecture_5_Nextflow.key.pdf?dl=0)
 
-### Nextflow
-https://www.nextflow.io/
+### [Nextflow](https://www.nextflow.io/)
 
-### NF-CORE
-https://nf-co.re/
+### [NF-CORE](https://nf-co.re/)
 
-Read basic documentation and install nextflow in your path !
+Read basic documentation and install nextflow in your path!
 
 ## Feb 7: NextFlow / nf-core chipseq
 

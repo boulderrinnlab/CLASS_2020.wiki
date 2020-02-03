@@ -6,7 +6,6 @@
 - SLURM review (interactive & batch jobs)
 - Go over class design file
 
-- SLURM
 
 ```
 exchange design files to have a total of 3 TFs (e.g., collaborate with another group)

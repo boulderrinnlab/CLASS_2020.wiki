@@ -2,8 +2,8 @@
 
 - SCREEN (screen -list / ctr-d + a)
 - Get fastq's for your TF
-- md5sum -c
 - SLURM review (interactive & batch jobs)
+- md5sum -c
 - Go over class design file
 
 

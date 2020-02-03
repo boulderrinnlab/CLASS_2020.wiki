@@ -1,6 +1,6 @@
 ## Feb 3: Set up Fiji to get ready to run nextflow
 
-- SCREEN (screen -list / ctr-d + a)
+- SCREEN (screen -list / ctr-d + a/ screen -r)
 - Get fastq's for your TF
 - SLURM review (interactive & batch jobs)
 - md5sum -c

@@ -20,6 +20,8 @@ Discuss and catch up on what we have learned about unix and commands etc
 
 [Lecture 5: Flowing with NEXTFlow](https://www.dropbox.com/s/tmwqn92221apig2/Lecture_5_Nextflow.key.pdf?dl=0)
 
+Nextflow paper: [Nextflow enables reproducible computational workflows](https://www.nature.com/articles/nbt.3820)
+
 ### [Nextflow](https://www.nextflow.io/)
 
 ### [NF-CORE](https://nf-co.re/)

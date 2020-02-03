@@ -1,9 +1,11 @@
 ## Feb 3: Set up Fiji to get ready to run nextflow
 
+- SCREEN (screen -list / ctr-d + a)
 - Get fastq's for your TF
 - md5sum -c
+- SLURM review (interactive & batch jobs)
 - Go over class design file
-- SCREEN (screen list / ctr-d /ctrl-a)
+
 - SLURM
 
 ```

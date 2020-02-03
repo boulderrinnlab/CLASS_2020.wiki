@@ -9,7 +9,8 @@
 
 ```
 exchange design files to have a total of 3 TFs (e.g., collaborate with another group)
--SCP or ideally git 
+`cp` design files. 
+What happened? How can we solve this? 
 ```
 
 

@@ -1,20 +1,3 @@
-## Feb 3: Set up Fiji to get ready to run nextflow
-
-- SCREEN (screen -list / ctr-d + a/ screen -r)
-- Get fastq's for your TF
-- SLURM review (interactive & batch jobs)
-- md5sum -c
-- Go over class design file
-
-
-```
-exchange design files to have a total of 3 TFs (e.g., collaborate with another group)
-`cp` design files. 
-What happened? How can we solve this? 
-```
-
-
-Discuss and catch up on what we have learned about unix and commands etc 
 
 ## Feb 5: NextFlow / nf-core chipseq
 
@@ -359,7 +342,23 @@ Design File presentations
 rsync
 ```
 
+## Feb 3: Set up Fiji to get ready to run nextflow
 
+- SCREEN (screen -list / ctr-d + a/ screen -r)
+- Get fastq's for your TF
+- SLURM review (interactive & batch jobs)
+- md5sum -c
+- Go over class design file
+
+
+```
+exchange design files to have a total of 3 TFs (e.g., collaborate with another group)
+`cp` design files. 
+What happened? How can we solve this? 
+```
+
+
+Discuss and catch up on what we have learned about unix and commands etc 
 
 
 

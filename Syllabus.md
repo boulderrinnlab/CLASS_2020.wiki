@@ -1,16 +1,19 @@
 ## Feb 7: NextFlow / nf-core chipseq
 
 ### Set up design and sample files — folder structures — Run.sh    
-sbatch run.sh
-squeue -u X000
-scancel jobid
+`sbatch run.sh`
+
+`squeue -u X000`
+
+`scancel jobid`
 
 ### Familiarize yourself and take notes on file types
 
 ```
 https://www.encodeproject.org/help/file-formats/
 ```
-Read next flow documentation and example nextflow.out 
+
+Read next flow documentation and nextflow.out 
 
 ```
 Homework google the programs used in nextflow.out    

@@ -1,6 +1,20 @@
 ## Feb 7: NextFlow / nf-core chipseq
 
-### Set up design and sample files — folder structures — Run.sh    
+### Set up design and sample files — folder structures — Run.sh   
+
+------
+#### GOAL -- Set up your project directory run for 3 TFs.
+
+- [ ] design.csv
+- [ ] nextflow.config
+- [ ] run.sh
+- [ ] blacklist
+- [ ] fastq directory w/ fastqs downloaded
+- [ ] checked by John or Michael
+- [ ] run pipeline
+
+-------
+ 
 `sbatch run.sh`
 
 `squeue -u X000`

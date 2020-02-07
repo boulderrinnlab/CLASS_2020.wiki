@@ -1,16 +1,3 @@
-
-## Feb 5: NextFlow / nf-core chipseq
-
-[Lecture 5: Flowing with NEXTFlow](https://www.dropbox.com/s/tmwqn92221apig2/Lecture_5_Nextflow.key.pdf?dl=0)
-
-Nextflow paper: [Nextflow enables reproducible computational workflows](https://www.nature.com/articles/nbt.3820)
-
-### [Nextflow](https://www.nextflow.io/)
-
-### [NF-CORE](https://nf-co.re/)
-
-Read basic documentation and install nextflow in your path!
-
 ## Feb 7: NextFlow / nf-core chipseq
 
 ### Set up design and sample files — folder structures — Run.sh    
@@ -359,6 +346,20 @@ What happened? How can we solve this?
 
 
 Discuss and catch up on what we have learned about unix and commands etc 
+
+
+
+## Feb 5: NextFlow / nf-core chipseq
+
+[Lecture 5: Flowing with NEXTFlow](https://www.dropbox.com/s/tmwqn92221apig2/Lecture_5_Nextflow.key.pdf?dl=0)
+
+Nextflow paper: [Nextflow enables reproducible computational workflows](https://www.nature.com/articles/nbt.3820)
+
+### [Nextflow](https://www.nextflow.io/)
+
+### [NF-CORE](https://nf-co.re/)
+
+Read basic documentation and install nextflow in your path!
 
 
 

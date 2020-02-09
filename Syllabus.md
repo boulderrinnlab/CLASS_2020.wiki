@@ -1,97 +1,38 @@
-## Feb 7: NextFlow / nf-core chipseq
+## Feb 10: Regroup, debug and / or rerun pipeline
 
-### Set up design and sample files — folder structures — Run.sh   
 
-------
-#### GOAL -- Set up your project directory run for 3 TFs.
-
-- [ ] design.csv
-- [ ] nextflow.config
-- [ ] run.sh
-- [ ] blacklist
-- [ ] fastq directory w/ fastqs downloaded
-- [ ] checked by John or Michael
-- [ ] run pipeline
-
--------
- 
-`sbatch run.sh`
-
-`squeue -u X000`
-
-`scancel jobid`
-
-### Familiarize yourself and take notes on file types
-
-```
-https://www.encodeproject.org/help/file-formats/
-```
-
-Read next flow documentation and nextflow.out 
-
-```
-Homework google the programs used in nextflow.out    
-Fastqc
-TimaGalore
-BWAMem
-SortBAM
-MergeBAM
-BigWig
-MACSCallPeak
-Peak QC
-```
-
->> Present two programs per group (one must BWAmem)
-
-## Feb 10: 
-    ### Goal to plan and get ready to run NF-Core ChIP-seq pipeline
-
-Time to do our first data analysis !
-Let's go over some handy principles
-Sbatch
-Screen
-squeue -u 
-scancel
-grep nextflow.out
-
-```
-Class Exercise: each group present a file format and where in the pipeline it is being executed and what columns and information are contained in the files
-```
-
-## Feb 12: Intuitive statistics I
+## Feb 12: Lecture : Transcriptional regulation and ChiPseq analysis pipeline.
+[Lecture](https://www.lncrna.io/bchm-5631-lectures-info)
 
 Lets cover some of the basic statistics being used in the NF-Core Chip-Seq pipeline.
+Probability Distributions: Poisson, Binomial, negative binomial
+Scan Statistics
 
-Parametric -vs- NonParametric data
-Probability Distributions: Poisson, Binomial, HyperGeometric, negative binomial, logarithmic 
-T-test, anova, wilcox/fisher, Kolmogorov–Smirnov test
-Scan statistics, False Discovery rate, EfECt SiZe
+```
+Download IGV:
+[IGV](https://software.broadinstitute.org/software/igv/download)
+```
 
 ```
 Recomended reading: Biometry Chapter 4
 
 ```
 
-## Feb 14: Intuitive Statistics II
-We will go over the most used statistics in the NF-Core ChipSeq container.
-Go over the files and designs and makes sure all groups are ready for run.sh !
+## Feb 14: DNA Binding proteins / Intuitive Statistics and analysis methods
 
 ```
 Class exercise: each group presents a statistical principle and how it is used in NF-CORE ChIPseq 
 ```
 
-## Feb 17: Regroup on Nextflow, Git, Sample sheet and Design files
+## Feb 17: Transposable "promoters"
+repeat masker
+ERVH Promoters 
+UCSC Genome Browser
 
-What happened and now what
+```
+load .bed to UCSC
 
-
-## Feb 19: What is happening during the run and what are the output files
-BAM
-BIGWIG
-IGV
-PEAKs
--- let's explore the result output !
-
+```
 
 ## Feb 21: Data analysis planning and brainstorming questions to address
 
@@ -100,7 +41,9 @@ Let’s figure out what we want to know about TF regulation on mRNA promoters,
 lncRNA promoters and LTR promoters 
 ```
 
-IGV install and visualization of ChiPseq results !
+```
+class exercise: present your DNA binding protein and proposed experiments
+```
 
 ## Feb 24: R and Data analysis visualization 
 
@@ -378,6 +321,48 @@ Nextflow paper: [Nextflow enables reproducible computational workflows](https://
 
 Read basic documentation and install nextflow in your path!
 
+## Feb 7: NextFlow / nf-core chipseq
+
+### Set up design and sample files — folder structures — Run.sh   
+
+------
+#### GOAL -- Set up your project directory run for 3 TFs.
+
+- [ ] design.csv
+- [ ] nextflow.config
+- [ ] run.sh
+- [ ] blacklist
+- [ ] fastq directory w/ fastqs downloaded
+- [ ] checked by John or Michael
+- [ ] run pipeline
+
+-------
+ 
+`sbatch run.sh`
+
+`squeue -u X000`
+
+`scancel jobid`
+
+### Familiarize yourself and take notes on file types
+
+```
+https://www.encodeproject.org/help/file-formats/
+```
+
+Read next flow documentation and nextflow.out 
+
+```
+Homework google the programs used in nextflow.out    
+Fastqc
+TimaGalore
+BWAMem
+SortBAM
+MergeBAM
+BigWig
+MACSCallPeak
+Peak QC
+```
 
 
 

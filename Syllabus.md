@@ -5,14 +5,9 @@
 Class exercise: each group presents a statistical principle and how it is used in NF-CORE ChIPseq 
 ```
 
-```
 Download IGV:
 [IGV] (https://software.broadinstitute.org/software/igv/download)
-```
-```
-IGV Resources [here] (https://www.lncrna.io/bchm-5631-lectures-info)
-
-```
+[IGV Resources](https://www.lncrna.io/bchm-5631-lectures-info)
 
 
 ## Feb 17: DNA Binding Proteins and Transposable "promoters"

@@ -5,8 +5,7 @@
 Class exercise: each group presents a statistical principle and how it is used in NF-CORE ChIPseq 
 ```
 
-Download IGV:
-[IGV] (https://software.broadinstitute.org/software/igv/download)
+[Download IGV](https://software.broadinstitute.org/software/igv/download)
 
 
 [IGV Resources](https://www.lncrna.io/bchm-5631-lectures-info)

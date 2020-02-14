@@ -10,6 +10,14 @@ Class exercise: each group presents a statistical principle and how it is used i
 
 [IGV Resources](https://www.lncrna.io/bchm-5631-lectures-info)
 
+[UCSC Genome Browser](https://genome.ucsc.edu/)
+
+```
+Class UCSC Account: MyData > Sign in:
+BCHM_5631
+Pswd : will tell y'all in class
+```
+
 
 ## Feb 17: DNA Binding Proteins and Transposable "promoters"
 repeat masker

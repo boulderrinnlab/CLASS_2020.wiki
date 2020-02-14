@@ -1,38 +1,24 @@
-## Feb 10: Regroup, debug and / or rerun pipeline
+## Feb 14: Class Presentations / IGV and UCSC Genome Browsing of your data!
 
-
-## Feb 12: Lecture : Transcriptional regulation and ChiPseq analysis pipeline.
-[Lecture](https://www.lncrna.io/bchm-5631-lectures-info)
-
-Lets cover some of the basic statistics being used in the NF-Core Chip-Seq pipeline.
-Probability Distributions: Poisson, Binomial, negative binomial
-Scan Statistics
-
-```
-Download IGV:
-[IGV](https://software.broadinstitute.org/software/igv/download)
-```
-
-```
-Recomended reading: Biometry Chapter 4
-
-```
-
-## Feb 14: DNA Binding proteins / Intuitive Statistics and analysis methods
 
 ```
 Class exercise: each group presents a statistical principle and how it is used in NF-CORE ChIPseq 
 ```
 
-## Feb 17: Transposable "promoters"
+```
+Download IGV:
+[IGV](https://software.broadinstitute.org/software/igv/download)
+```
+```
+[IGV Resources] (https://www.lncrna.io/bchm-5631-lectures-info)
+
+```
+
+
+## Feb 17: DNA Binding Proteins and Transposable "promoters"
 repeat masker
 ERVH Promoters 
-UCSC Genome Browser
 
-```
-load .bed to UCSC
-
-```
 
 ## Feb 21: Data analysis planning and brainstorming questions to address
 
@@ -362,6 +348,24 @@ MergeBAM
 BigWig
 MACSCallPeak
 Peak QC
+```
+
+
+## Feb 10: Regroup, debug and / or rerun pipeline
+
+
+## Feb 12: Lecture : Transcriptional regulation and ChiPseq analysis pipeline.
+[Lecture](https://www.lncrna.io/bchm-5631-lectures-info)
+
+Lets cover some of the basic statistics being used in the NF-Core Chip-Seq pipeline.
+Probability Distributions: Poisson, Binomial, negative binomial
+Scan Statistics
+
+
+
+```
+Recomended reading: Biometry Chapter 4
+
 ```
 
 

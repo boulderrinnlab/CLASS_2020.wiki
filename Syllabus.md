@@ -10,23 +10,29 @@ UCSC Download page
 
 Required Reading:
 
-[TE-DNA]()
-[TE-RNA]()
-[E-CLIP]()
+[TE-DNA](https://www.lncrna.io/bchm-5631-lectures-info)
+[TE-RNA](https://www.lncrna.io/bchm-5631-lectures-info)
+[E-CLIP](https://www.lncrna.io/bchm-5631-lectures-info)
 
-
-## Feb 21: Data analysis planning and brainstorming questions to address
+## Feb 21: Exploring the larger dataset.
 
 ```
-Let’s figure out what we want to know about TF regulation on mRNA promoters, 
-lncRNA promoters and LTR promoters 
+Shares/rinn_class/data/ ---- 
 ```
 
 ```
-class exercise: present your DNA binding protein and proposed experiments
+Class exercise: download and view:
+BigWig and BroadPeak Files from this run versus on of yours
+Are the results similar?
 ```
 
-## Feb 24: R and Data analysis visualization 
+## Feb 24: Class discussion of questions
+
+```
+Each group presents three questions they would like to address based on the TE-DNA, TE-RBP, E-CLIP study designs.
+```
+
+## Feb 26: R and Data analysis visualization 
 
 Intro to R 
 Install R, discuss some basics commands.
@@ -38,38 +44,59 @@ Good R tutorial:
 https://www.youtube.com/watch?v=fDRa82lxzaU
 ```
 
-## Feb 26: ChIPSeeker I -- Setting up R to make first plots of Chip-Seq results
+## Feb 28: Fiji R-viz
+Set up working directories
+Tour of key features
+Install Libraries (Rtracklayer etc)
+'R-Git'
+
+## March 2: Class on own required reading:
+
+[Read Chipseeker documentation](http://bioconductor.org/packages/devel/bioc/vignettes/ChIPseeker/inst/doc/ChIPseeker.html)
+
+[Install Chipseeker](https://bioconductor.org/packages/release/bioc/html/ChIPseeker.html)
+
+Look into: 
+
+```
+tagHeatmap(tagMatrix, xlim=c(-3000, 3000), color="red")
+```
+
+```
+plotAvgProf(tagMatrix, xlim=c(-3000, 3000),
+            xlab="Genomic Region (5'->3')", ylab = "Read Count Frequency")
+```
+
+
+
+## March 4: ChIPSeeker I -- Setting up R to make first plots of Chip-Seq results
 Meta plots of all promoters
 
-```
-Read Chipseeker documentation 
-```
 
-## Feb 28: ChiPSeeker II -- Setting up R to make first plots of Chip-Seq results
+## March 6: ChiPSeeker II -- Setting up R to make first plots of Chip-Seq results
 Meta plots of all promoters
     #####Do all DNA binding proteins have the same pattern?
     #####Digging into ChipSeeker
 
-## March 2: ChipSeeker III -- Polishing results
+## March 9: ChipSeeker III -- Polishing results
 Finalizing first analyses
 
 ```
 Class exercise of how to now compare mRNA, lncRNA and LTR promoter binding properties
 ```
 
-## March 4: Group Data presentation : suggestions for future experiments
+## March 11: Group Data presentation : suggestions for future experiments
 
-## March 6: Make plan to divide up planned analyses
+## March 13: Make plan to divide up planned analyses
 
-## March 9-20 : Run R analyses for TF regulation of mRNA 
+## March 13-20 : Run R analyses for TF regulation of mRNA 
 
-## March 31- April 20: pRactical
+## March 20 - April 20: pRactical
 
 ```
 Can we use data standards and reporducibility to write a paper on our findings?
 Let's set up the Paper-Pository on Git
 ```
-
 
 +++++++++++++++++++++++
 

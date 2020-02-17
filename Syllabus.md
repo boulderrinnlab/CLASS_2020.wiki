@@ -2,7 +2,7 @@
 
 [Lecture: DNA Binding Proteins from Structures to "Meta-analysis"](URL)
 
-####repeat masker
+#### repeat masker
 
 ```
 UCSC Download page

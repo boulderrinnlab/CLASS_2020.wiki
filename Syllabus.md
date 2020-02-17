@@ -1,27 +1,18 @@
-## Feb 14: Class Presentations / IGV and UCSC Genome Browsing of your data!
+## Feb 17: DNA Binding Proteins from Structures to "Meta-analysis"
 
+[Lecture: DNA Binding Proteins from Structures to "Meta-analysis"](URL)
 
-```
-Class exercise: each group presents a statistical principle and how it is used in NF-CORE ChIPseq 
-```
-
-[Download IGV](https://software.broadinstitute.org/software/igv/download)
-
-
-[IGV Resources](https://www.lncrna.io/bchm-5631-lectures-info)
-
-[UCSC Genome Browser](https://genome.ucsc.edu/)
+####repeat masker
 
 ```
-Class UCSC Account: MyData > Sign in:
-BCHM_5631
-Pswd : will tell y'all in class
+UCSC Download page
 ```
 
+Required Reading:
 
-## Feb 17: DNA Binding Proteins and Transposable "promoters"
-repeat masker
-ERVH Promoters 
+[TE-DNA]()
+[TE-RNA]()
+[E-CLIP]()
 
 
 ## Feb 21: Data analysis planning and brainstorming questions to address
@@ -365,12 +356,30 @@ Lets cover some of the basic statistics being used in the NF-Core Chip-Seq pipel
 Probability Distributions: Poisson, Binomial, negative binomial
 Scan Statistics
 
-
-
 ```
 Recomended reading: Biometry Chapter 4
 
 ```
+## Feb 14: Class Presentations / IGV and UCSC Genome Browsing of your data!
+
+
+```
+Class exercise: each group presents a statistical principle and how it is used in NF-CORE ChIPseq 
+```
+
+[Download IGV](https://software.broadinstitute.org/software/igv/download)
+
+
+[IGV Resources](https://www.lncrna.io/bchm-5631-lectures-info)
+
+[UCSC Genome Browser](https://genome.ucsc.edu/)
+
+```
+Class UCSC Account: MyData > Sign in:
+BCHM_5631
+Pswd : will tell y'all in class
+```
+
 
 
 

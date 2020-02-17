@@ -36,6 +36,9 @@ BigWig and BroadPeak Files from this run versus on of yours
 Are the results similar?
 ```
 
+## Feb 21: R intro 1
+
+
 ## Feb 24: Class discussion of questions
 
 ```

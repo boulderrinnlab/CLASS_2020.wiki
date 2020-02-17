@@ -24,7 +24,7 @@ Required Reading:
 [TE-RNA](https://www.lncrna.io/bchm-5631-lectures-info)
 [E-CLIP](https://www.lncrna.io/bchm-5631-lectures-info)
 
-## Feb 21: Exploring the larger dataset.
+## Feb 19: Exploring the larger dataset.
 
 ```
 Shares/rinn_class/data/ ---- 
@@ -40,6 +40,7 @@ Are the results similar?
 
 ```
 Each group presents three questions they would like to address based on the TE-DNA, TE-RBP, E-CLIP study designs.
+Each person 3 questions.
 ```
 
 ## Feb 26: R and Data analysis visualization 

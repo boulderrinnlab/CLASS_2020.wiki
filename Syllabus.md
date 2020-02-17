@@ -18,7 +18,7 @@
 /Shares/rinn_class/data/genomes/human/gencode/v32/gencode.v32.annotation.gtf \
 ```
 
-Required Reading:
+[Required Reading](https://www.lncrna.io/bchm-5631-lectures-info)
 
 [TE-DNA](https://www.dropbox.com/s/8nm4w1p5ka4gzig/TE-DNA.pdf?dl=0)
 [TE-RNA](https://www.dropbox.com/s/b1ndmiu588ay3qo/RBP-TE.pdf?dl=0)

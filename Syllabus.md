@@ -6,9 +6,16 @@
 [UCSC Download page](http://hgdownload.soe.ucsc.edu/downloads.html)
 
 #### Gencode annotations
-[Gencode Download Page]()
+[Gencode Download Page](https://www.gencodegenes.org/human/release_33.html)
+
+#### Pre-downloaded
+
 ```
+#Genome file
 /Shares/rinn_class/data/genomes/human/gencode/v32/GRCh38.p13.genome.fa \
+
+#Annotation file
+/Shares/rinn_class/data/genomes/human/gencode/v32/gencode.v32.annotation.gtf \
 ```
 
 Required Reading:

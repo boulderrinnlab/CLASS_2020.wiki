@@ -1,6 +1,6 @@
 ## Feb 17: DNA Binding Proteins from Structures to "Meta-analysis"
 
-[Lecture: DNA Binding Proteins from Structures to "Meta-analysis"](https://www.lncrna.io/bchm-5631-lectures-info)
+[Lecture 7: DNA Binding Proteins from Structures to "Meta-analysis"](https://www.lncrna.io/bchm-5631-lectures-info)
 
 #### repeat masker
 [UCSC Download page](http://hgdownload.soe.ucsc.edu/downloads.html)
@@ -20,9 +20,9 @@
 
 Required Reading:
 
-[TE-DNA](https://www.lncrna.io/bchm-5631-lectures-info)
-[TE-RNA](https://www.lncrna.io/bchm-5631-lectures-info)
-[E-CLIP](https://www.lncrna.io/bchm-5631-lectures-info)
+[TE-DNA](https://www.dropbox.com/s/8nm4w1p5ka4gzig/TE-DNA.pdf?dl=0)
+[TE-RNA](https://www.dropbox.com/s/b1ndmiu588ay3qo/RBP-TE.pdf?dl=0)
+[E-CLIP](https://www.dropbox.com/s/dh66iqq8cev03a4/eCLIP.pdf?dl=0)
 
 ## Feb 19: Exploring the larger dataset.
 

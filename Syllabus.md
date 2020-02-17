@@ -75,8 +75,9 @@ Meta plots of all promoters
 
 ## March 6: ChiPSeeker II -- Setting up R to make first plots of Chip-Seq results
 Meta plots of all promoters
-    ##### Do all DNA binding proteins have the same pattern?
-    ##### Digging into ChipSeeker
+
+##### Do all DNA binding proteins have the same pattern?
+##### Digging into ChipSeeker
 
 ## March 9: ChipSeeker III -- Polishing results
 Finalizing first analyses

@@ -3,9 +3,12 @@
 [Lecture: DNA Binding Proteins from Structures to "Meta-analysis"](https://www.lncrna.io/bchm-5631-lectures-info)
 
 #### repeat masker
+[UCSC Download page](http://hgdownload.soe.ucsc.edu/downloads.html)
 
+#### Gencode annotations
+[Gencode Download Page]()
 ```
-UCSC Download page
+/Shares/rinn_class/data/genomes/human/gencode/v32/GRCh38.p13.genome.fa \
 ```
 
 Required Reading:

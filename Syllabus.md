@@ -1,6 +1,6 @@
 ## Feb 17: DNA Binding Proteins from Structures to "Meta-analysis"
 
-[Lecture: DNA Binding Proteins from Structures to "Meta-analysis"](URL)
+[Lecture: DNA Binding Proteins from Structures to "Meta-analysis"](https://www.lncrna.io/bchm-5631-lectures-info)
 
 #### repeat masker
 

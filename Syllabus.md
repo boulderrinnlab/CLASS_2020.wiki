@@ -26,9 +26,18 @@
 
 ## Feb 19: Exploring the larger dataset.
 
+
 ```
-Shares/rinn_class/data/ ---- 
+/Shares/rinn_class/data/k562_chip/
 ```
+
+
+#### Assess reproducibility of tracks
+- Your tracks
+- Encode tracks (go to portal download bigwigs)
+- Pre-baked tracks
+
+Install x2go to use IGV on fiji.
 
 ```
 Class exercise: download and view:

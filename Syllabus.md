@@ -1,51 +1,12 @@
-## Feb 17: DNA Binding Proteins from Structures to "Meta-analysis"
+## Feb 21: Introduction to R: Part 1
 
-[Lecture 7: DNA Binding Proteins from Structures to "Meta-analysis"](https://www.lncrna.io/bchm-5631-lectures-info)
+First: a quick tour of UCSC table browser 
+- How to load a RMSK track into IGV or R
 
-#### repeat masker
-[UCSC Download page](http://hgdownload.soe.ucsc.edu/downloads.html)
+[Lecture 8: Introduction to R](https://www.lncrna.io/bchm-5631-lectures-info)
 
-#### Gencode annotations
-[Gencode Download Page](https://www.gencodegenes.org/human/release_33.html)
-
-#### Pre-downloaded
-
-```
-#Genome file
-/Shares/rinn_class/data/genomes/human/gencode/v32/GRCh38.p13.genome.fa \
-
-#Annotation file
-/Shares/rinn_class/data/genomes/human/gencode/v32/gencode.v32.annotation.gtf \
-```
-
-[Required Reading](https://www.lncrna.io/bchm-5631-lectures-info)
-
-[TE-DNA](https://www.dropbox.com/s/8nm4w1p5ka4gzig/TE-DNA.pdf?dl=0)
-[TE-RNA](https://www.dropbox.com/s/b1ndmiu588ay3qo/RBP-TE.pdf?dl=0)
-[E-CLIP](https://www.dropbox.com/s/dh66iqq8cev03a4/eCLIP.pdf?dl=0)
-
-## Feb 19: Exploring the larger dataset.
-
-
-```
-/Shares/rinn_class/data/k562_chip/
-```
-
-
-#### Assess reproducibility of tracks
-- Your tracks
-- Encode tracks (go to portal download bigwigs)
-- Pre-baked tracks
-
-Install x2go to use IGV on fiji.
-
-```
-Class exercise: download and view:
-BigWig and BroadPeak Files from this run versus on of yours
-Are the results similar?
-```
-
-## Feb 21: R intro 1
+Try loading a peak file into R
+- they are just tab seperated tables and can be loaded with read.table(sep = "\t)
 
 
 ## Feb 24: Class discussion of questions
@@ -429,6 +390,53 @@ Class exercise: each group presents a statistical principle and how it is used i
 Class UCSC Account: MyData > Sign in:
 BCHM_5631
 Pswd : will tell y'all in class
+```
+
+## Feb 17: DNA Binding Proteins from Structures to "Meta-analysis"
+
+[Lecture 7: DNA Binding Proteins from Structures to "Meta-analysis"](https://www.lncrna.io/bchm-5631-lectures-info)
+
+#### repeat masker
+[UCSC Download page](http://hgdownload.soe.ucsc.edu/downloads.html)
+
+#### Gencode annotations
+[Gencode Download Page](https://www.gencodegenes.org/human/release_33.html)
+
+#### Pre-downloaded
+
+```
+#Genome file
+/Shares/rinn_class/data/genomes/human/gencode/v32/GRCh38.p13.genome.fa \
+
+#Annotation file
+/Shares/rinn_class/data/genomes/human/gencode/v32/gencode.v32.annotation.gtf \
+```
+
+[Required Reading](https://www.lncrna.io/bchm-5631-lectures-info)
+
+[TE-DNA](https://www.dropbox.com/s/8nm4w1p5ka4gzig/TE-DNA.pdf?dl=0)
+[TE-RNA](https://www.dropbox.com/s/b1ndmiu588ay3qo/RBP-TE.pdf?dl=0)
+[E-CLIP](https://www.dropbox.com/s/dh66iqq8cev03a4/eCLIP.pdf?dl=0)
+
+## Feb 19: Exploring the larger dataset.
+
+
+```
+/Shares/rinn_class/data/k562_chip/
+```
+
+
+#### Assess reproducibility of tracks
+- Your tracks
+- Encode tracks (go to portal download bigwigs)
+- Pre-baked tracks
+
+Install x2go to use IGV on fiji.
+
+```
+Class exercise: download and view:
+BigWig and BroadPeak Files from this run versus on of yours
+Are the results similar?
 ```
 
 

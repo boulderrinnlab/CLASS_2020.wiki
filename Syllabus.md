@@ -1,16 +1,5 @@
-## Feb 21: Introduction to R: Part 1
-
-First: a quick tour of UCSC table browser 
-- How to load a RMSK track into IGV or R
-
-[Lecture 8: Introduction to R](https://www.lncrna.io/bchm-5631-lectures-info)
-
-Try loading a peak file into R
-- they are just tab seperated tables and can be loaded with read.table(sep = "\t)
-
 
 ## Feb 24: Class discussion of questions
-
 
 ```
 Each group presents three questions they would like to address based on the TE-DNA, TE-RBP, E-CLIP study designs.
@@ -22,23 +11,18 @@ Presentation outline:
 - Present the question that you would like to pursue with the class dataset
 - Discuss how you'd like to use lessons from this class in your own research
 
-## Feb 26: R and Data analysis visualization 
+## Feb 26: R Part II
 
-Intro to R 
-Install R, discuss some basics commands.
-Intro to Rviz
-Chipseeker install 
+Continuation of R principles, basics and NOW PLOTTING
+-rGit
 
 ```
 Good R tutorial:
 https://www.youtube.com/watch?v=fDRa82lxzaU
 ```
 
-## Feb 28: Fiji R-viz
-Set up working directories
-Tour of key features
-Install Libraries (Rtracklayer etc)
-'R-Git'
+## Feb 28: R Part III : R for biology (granges / rtracklayer etc).
+
 
 ## March 2: Class on own required reading:
 
@@ -444,6 +428,16 @@ Class exercise: download and view:
 BigWig and BroadPeak Files from this run versus on of yours
 Are the results similar?
 ```
+
+## Feb 21: Introduction to R: Part 1
+
+First: a quick tour of UCSC table browser 
+- How to load a RMSK track into IGV or R
+
+[Lecture 8: Introduction to R](https://www.lncrna.io/bchm-5631-lectures-info)
+
+Try loading a peak file into R
+- they are just tab seperated tables and can be loaded with read.table(sep = "\t)
 
 
 

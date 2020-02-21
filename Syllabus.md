@@ -11,10 +11,16 @@ Try loading a peak file into R
 
 ## Feb 24: Class discussion of questions
 
+
 ```
 Each group presents three questions they would like to address based on the TE-DNA, TE-RBP, E-CLIP study designs.
 Each person 3 questions.
 ```
+
+Presentation outline:
+- Introduce yourself and your research
+- Present the question that you would like to pursue with the class dataset
+- Discuss how you'd like to use lessons from this class in your own research
 
 ## Feb 26: R and Data analysis visualization 
 

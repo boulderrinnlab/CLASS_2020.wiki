@@ -1,20 +1,11 @@
-
-## Feb 24: Class discussion of questions
-
-```
-Each group presents three questions they would like to address based on the TE-DNA, TE-RBP, E-CLIP study designs.
-Each person 3 questions.
-```
-
-Presentation outline:
-- Introduce yourself and your research
-- Present the question that you would like to pursue with the class dataset
-- Discuss how you'd like to use lessons from this class in your own research
-
 ## Feb 26: R Part II
 
-Continuation of R principles, basics and NOW PLOTTING
--rGit
+[Lecture 9: Intro to R -- part II](https://www.lncrna.io/bchm-5631-lectures-info)
+
+- Continuation of R data types
+- Introduction to ggplot2 and tidyverse
+- Exercise -- plotting gene profiles
+- Git from R
 
 ```
 Good R tutorial:
@@ -441,5 +432,16 @@ Try loading a peak file into R
 
 
 
+## Feb 24: Class discussion of questions
+
+```
+Each group presents three questions they would like to address based on the TE-DNA, TE-RBP, E-CLIP study designs.
+Each person 3 questions.
+```
+
+Presentation outline:
+- Introduce yourself and your research
+- Present the question that you would like to pursue with the class dataset
+- Discuss how you'd like to use lessons from this class in your own research
 
 

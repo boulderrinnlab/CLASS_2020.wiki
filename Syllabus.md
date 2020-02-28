@@ -1,18 +1,17 @@
-## Feb 26: R Part II
+## Feb 28: R Part III : R for Genomics (GRanges / rtracklayer )
 
-[Lecture 9: Intro to R -- part II](https://www.lncrna.io/bchm-5631-lectures-info)
-
-- Continuation of R data types
-- Introduction to ggplot2 and tidyverse
-- Exercise -- plotting gene profiles
-- Git from R
-
+Install the following packages in fiji-viz/RStudio
 ```
-Good R tutorial:
-https://www.youtube.com/watch?v=fDRa82lxzaU
+install.packages("BiocManager")
+BiocManager::install("GenomicRanges")
+BiocManager::install("rtracklayer")
+BiocManager::install("rtracklayer")
 ```
 
-## Feb 28: R Part III : R for biology (granges / rtracklayer etc).
+- Review your solutions to the for loop/plotting exercise
+- Introduce GRanges and findOverlaps
+- Read in peak files, repeatMasker files, and find overlaps
+
 
 
 ## March 2: Class on own required reading:
@@ -443,5 +442,20 @@ Presentation outline:
 - Introduce yourself and your research
 - Present the question that you would like to pursue with the class dataset
 - Discuss how you'd like to use lessons from this class in your own research
+
+
+## Feb 26: R Part II
+
+[Lecture 9: Intro to R -- part II](https://www.lncrna.io/bchm-5631-lectures-info)
+
+- Continuation of R data types
+- Introduction to ggplot2 and tidyverse
+- Exercise -- plotting gene profiles
+- Git from R
+
+```
+Good R tutorial:
+https://www.youtube.com/watch?v=fDRa82lxzaU
+```
 
 

@@ -25,12 +25,11 @@ If you get stuck, ask your group members for help and if you're still stuck, ask
 
 
 
-## March 4: ChIPSeeker I -- Setting up R to make first plots of Chip-Seq results
-Meta plots of all promoters
+## March 4: Review TE / TF metaplots
 
 
-## March 6: ChiPSeeker II -- Setting up R to make first plots of Chip-Seq results
-Meta plots of all promoters
+
+## March 6: More plotting peaks and their overlaps
 
 ##### Do all DNA binding proteins have the same pattern?
 ##### Digging into ChipSeeker

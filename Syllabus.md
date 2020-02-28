@@ -16,9 +16,7 @@ BiocManager::install("rtracklayer")
 
 ## March 2: Class on own required reading:
 
-[Read Chipseeker documentation](http://bioconductor.org/packages/devel/bioc/vignettes/ChIPseeker/inst/doc/ChIPseeker.html)
 
-[Install Chipseeker](https://bioconductor.org/packages/release/bioc/html/ChIPseeker.html)
 
 Look into: 
 

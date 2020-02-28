@@ -17,18 +17,11 @@ BiocManager::install("rtracklayer")
 
 ## March 2: Class on own -- peak plotting exercise
 
+Exercise: Make some plots to characterize the overlap of ChIP-seq peaks with TEs. 
 
+Can be as simple as plotting the number of overlaps of one particular TF with a class of TEs - OR - since you have data for all the TFs, you can plot each protein's peaks and where they fall in relation to the center of the repeat -- i.e. a metaplot heatmap or profile plot.
 
-Look into: 
-
-```
-tagHeatmap(tagMatrix, xlim=c(-3000, 3000), color="red")
-```
-
-```
-plotAvgProf(tagMatrix, xlim=c(-3000, 3000),
-            xlab="Genomic Region (5'->3')", ylab = "Read Count Frequency")
-```
+If you get stuck, ask your group members for help and if you're still stuck, ask in the general slack channel. We will go over your plots and code on Wednesday.
 
 
 

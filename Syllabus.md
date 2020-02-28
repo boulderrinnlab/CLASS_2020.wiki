@@ -1,10 +1,11 @@
 ## Feb 28: R Part III : R for Genomics (GRanges / rtracklayer)
 
+[Lecture 10: R for Genomics -- part I](https://www.lncrna.io/bchm-5631-lectures-info)
+
 Install the following packages in fiji-viz/RStudio
 ```
 install.packages("BiocManager")
 BiocManager::install("GenomicRanges")
-BiocManager::install("rtracklayer")
 BiocManager::install("rtracklayer")
 ```
 

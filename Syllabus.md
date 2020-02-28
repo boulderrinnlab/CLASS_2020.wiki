@@ -1,4 +1,4 @@
-## Feb 28: R Part III : R for Genomics (GRanges / rtracklayer )
+## Feb 28: R Part III : R for Genomics (GRanges / rtracklayer)
 
 Install the following packages in fiji-viz/RStudio
 ```
@@ -14,7 +14,7 @@ BiocManager::install("rtracklayer")
 
 
 
-## March 2: Class on own required reading:
+## March 2: Class on own -- peak plotting exercise
 
 
 

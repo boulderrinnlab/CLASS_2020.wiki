@@ -18,16 +18,17 @@ Group 3 (TE): Alison, Devon, Tom, Kevin, Guilia
 
 ## March 6: 
 - [ ] Git Structure
-- [ ] Make plots for your groups
+- [ ] Tool building: Clustering
+- [ ] Start Clustering
 
-## March 9: ChipSeeker III -- Polishing results
-Finalizing first analyses
+## March 9: 
 
-```
-Class exercise of how to now compare mRNA, lncRNA and LTR promoter binding properties
-```
+- [ ] Clustering analysis
+- [ ] regroup and discussion of Figures
 
 ## March 11: Group Data presentation : suggestions for future experiments
+
+- [ ] MEME 
 
 ## March 13: Make plan to divide up planned analyses
 

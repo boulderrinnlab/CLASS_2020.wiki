@@ -1,38 +1,24 @@
-## Feb 28: R Part III : R for Genomics (GRanges / rtracklayer)
+## March 4: Review TE / TF metaplots exercise
 
-[Lecture 10: R for Genomics -- part I](https://www.lncrna.io/bchm-5631-lectures-info)
-
-Install the following packages in fiji-viz/RStudio
+- [ ] 3 Groups of 5
 ```
-install.packages("BiocManager")
-BiocManager::install("GenomicRanges")
-BiocManager::install("rtracklayer")
+Group 1 (mRNA): Kristen, Shelby, Ben, Soroya, Arpan
+Group 2 (lncRNA): Savannah, Michael, Tao, Dan, Graycen 
+Group 3 (TE): Alison, Devon, Tom, Kevin, Guilia
 ```
 
-- Review your solutions to the for loop/plotting exercise
-- Introduce GRanges and findOverlaps
-- Read in peak files, repeatMasker files, and find overlaps
+- [ ] Regroup on Granges
+
+- [ ] Go over TE intersection plots and problems
+
+- [ ] Granges Gencode
+- [ ] Granges consensus.peak.file
+- [ ] Intersect Granges
 
 
-
-## March 2: Class on own -- peak plotting exercise
-
-Exercise: Make some plots to characterize the overlap of ChIP-seq peaks with TEs. 
-
-Can be as simple as plotting the number of overlaps of one particular TF with a class of TEs - OR - since you have data for all the TFs, you can plot each protein's peaks and where they fall in relation to the center of the repeat -- i.e. a metaplot heatmap or profile plot.
-
-If you get stuck, ask your group members for help and if you're still stuck, ask in the general slack channel. We will go over your plots and code on Wednesday.
-
-
-
-## March 4: Review TE / TF metaplots
-
-
-
-## March 6: More plotting peaks and their overlaps
-
-##### Do all DNA binding proteins have the same pattern?
-##### Digging into ChipSeeker
+## March 6: 
+- [ ] Git Structure
+- [ ] Make plots for your groups
 
 ## March 9: ChipSeeker III -- Polishing results
 Finalizing first analyses
@@ -449,4 +435,28 @@ Good R tutorial:
 https://www.youtube.com/watch?v=fDRa82lxzaU
 ```
 
+## Feb 28: R Part III : R for Genomics (GRanges / rtracklayer)
+
+[Lecture 10: R for Genomics -- part I](https://www.lncrna.io/bchm-5631-lectures-info)
+
+Install the following packages in fiji-viz/RStudio
+```
+install.packages("BiocManager")
+BiocManager::install("GenomicRanges")
+BiocManager::install("rtracklayer")
+```
+
+- Review your solutions to the for loop/plotting exercise
+- Introduce GRanges and findOverlaps
+- Read in peak files, repeatMasker files, and find overlaps
+
+
+
+## March 2: Class on own -- peak plotting exercise
+
+Exercise: Make some plots to characterize the overlap of ChIP-seq peaks with TEs. 
+
+Can be as simple as plotting the number of overlaps of one particular TF with a class of TEs - OR - since you have data for all the TFs, you can plot each protein's peaks and where they fall in relation to the center of the repeat -- i.e. a metaplot heatmap or profile plot.
+
+If you get stuck, ask your group members for help and if you're still stuck, ask in the general slack channel. We will go over your plots and code on Wednesday.
 

@@ -6,15 +6,10 @@ Group 1 (mRNA): Kristen, Shelby, Ben, Soroya, Arpan
 Group 2 (lncRNA): Savannah, Michael, Tao, Dan, Graycen 
 Group 3 (TE): Alison, Devon, Tom, Kevin, Guilia
 ```
-
-- [ ] Regroup on Granges
-
-- [ ] Go over TE intersection plots and problems
-
 - [ ] Granges Gencode
 - [ ] Granges consensus.peak.file
 - [ ] Intersect Granges
-
+- [ ] Go over TE intersection plots and problems
 
 ## March 6: 
 - [ ] Git Structure

@@ -2,7 +2,7 @@
 
 - Fix RMarkdown with Jon
 - Introduction to RMarkdown and functions
-- Git Structure -- how teams will be committing to class repository `/scratch/Users/<identikey>`
+- Git structure -- how teams will be committing to class repository `/scratch/Users/<identikey>`
 - Discussion: Clustering
 
 #### Exercise: Creating a gold-standard peak set

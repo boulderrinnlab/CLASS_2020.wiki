@@ -1,11 +1,17 @@
 ## March 6: 
 
 - Fix RMarkdown with Jon
-- Introduce RMarkdown
-- Git Structure -- how teams will be committing to class repository
+- Introduction to RMarkdown and functions
+- Git Structure -- how teams will be committing to class repository `/scratch/Users/<identikey>`
 - Discussion: Clustering
-- Exercise: Creating a gold-standard peak set. 
 
+#### Exercise: Creating a gold-standard peak set
+
+Write a function that will require peaks to be present in all replicates per TF. Then iterate over all TFs to create peak sets (GRanges objects) that consist of peaks present in all replicates. Write these peaks to one bed file per TF. Copy these peak files to your class directory `/Shares/rinn_class/<identikey>`. We will be reviewing these files on Monday. 
+
+Bonus: Write the function such that the number or percent of replicates required is adjustable. 
+
+Considerations: Do you want to merge the peak regions? What is the minimum overlap required? How do the results change when this parameter is varied? How many peaks do we lose by doing this approach?
 
 ```
 Group 1 (mRNA): Kristen, Shelby, Ben, Soroya, Arpan

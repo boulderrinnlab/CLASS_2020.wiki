@@ -5,7 +5,7 @@
 - Git structure -- how teams will be committing to class repository `/scratch/Users/<identikey>`
 - Discussion: Clustering
 
-#### Exercise 3: Practicing with Git
+#### Exercise 1: Practicing with Git
 
 Each person contributes commmits to the README.md in each group. Submit a pull request to the master branch. 
 

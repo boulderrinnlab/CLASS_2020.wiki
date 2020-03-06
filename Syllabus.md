@@ -1,20 +1,17 @@
-## March 4: Review TE / TF metaplots exercise
+## March 6: 
 
-- [ ] 3 Groups of 5
+- Fix RMarkdown with Jon
+- Introduce RMarkdown
+- Git Structure -- how teams will be committing to class repository
+- Discussion: Clustering
+- Exercise: Creating a gold-standard peak set. 
+
+
 ```
 Group 1 (mRNA): Kristen, Shelby, Ben, Soroya, Arpan
 Group 2 (lncRNA): Savannah, Michael, Tao, Dan, Graycen 
 Group 3 (TE): Alison, Devon, Tom, Kevin, Guilia
 ```
-- [ ] Granges Gencode
-- [ ] Granges consensus.peak.file
-- [ ] Intersect Granges
-- [ ] Go over TE intersection plots and problems
-
-## March 6: 
-- [ ] Git Structure
-- [ ] Tool building: Clustering
-- [ ] Start Clustering
 
 ## March 9: 
 
@@ -455,4 +452,19 @@ Exercise: Make some plots to characterize the overlap of ChIP-seq peaks with TEs
 Can be as simple as plotting the number of overlaps of one particular TF with a class of TEs - OR - since you have data for all the TFs, you can plot each protein's peaks and where they fall in relation to the center of the repeat -- i.e. a metaplot heatmap or profile plot.
 
 If you get stuck, ask your group members for help and if you're still stuck, ask in the general slack channel. We will go over your plots and code on Wednesday.
+
+
+## March 4: Review TE / TF metaplots exercise
+
+- [ ] 3 Groups of 5
+```
+Group 1 (mRNA): Kristen, Shelby, Ben, Soroya, Arpan
+Group 2 (lncRNA): Savannah, Michael, Tao, Dan, Graycen 
+Group 3 (TE): Alison, Devon, Tom, Kevin, Guilia
+```
+- [ ] Granges Gencode
+- [ ] Granges consensus.peak.file
+- [ ] Intersect Granges
+- [ ] Go over TE intersection plots and problems
+
 

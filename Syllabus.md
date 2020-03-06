@@ -5,7 +5,11 @@
 - Git structure -- how teams will be committing to class repository `/scratch/Users/<identikey>`
 - Discussion: Clustering
 
-#### Exercise: Creating a gold-standard peak set
+#### Exercise 3: Practicing with Git
+
+Each person contributes commmits to the README.md in each group. Submit a pull request to the master branch. 
+
+#### Exercise 2: Creating a gold-standard peak set
 
 Write a function that will require peaks to be present in all replicates per TF. Then iterate over all TFs to create peak sets (GRanges objects) that consist of peaks present in all replicates. Write these peaks to one bed file per TF. Copy these peak files to your class directory `/Shares/rinn_class/<identikey>`. We will be reviewing these files on Monday. 
 

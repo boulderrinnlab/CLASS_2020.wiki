@@ -1,21 +1,3 @@
-## March 6: 
-
-- Fix RMarkdown with Jon
-- Introduction to RMarkdown and functions
-- Git structure -- how teams will be committing to class repository `/scratch/Users/<identikey>`
-- Discussion: Clustering
-
-#### Exercise 1: Practicing with Git
-
-Each person contributes commmits to the README.md in each group. Submit a pull request to the master branch. 
-
-#### Exercise 2: Creating a gold-standard peak set
-
-Write a function that will require peaks to be present in all replicates per TF. Then iterate over all TFs to create peak sets (GRanges objects) that consist of peaks present in all replicates. Write these peaks to one bed file per TF. Copy these peak files to your class directory `/Shares/rinn_class/students/<identikey>`. We will be reviewing these files on Monday. 
-
-Bonus: Write the function such that the number or percent of replicates required is adjustable. 
-
-Considerations: Do you want to merge the peak regions? What is the minimum overlap required? How do the results change when this parameter is varied? How many peaks do we lose by doing this approach?
 
 ```
 Group 1 (mRNA): Kristen, Shelby, Ben, Soroya, Arpan
@@ -25,18 +7,18 @@ Group 3 (TE): Alison, Devon, Tom, Kevin, Guilia
 
 ## March 9: 
 
-- [ ] Clustering analysis
-- [ ] regroup and discussion of Figures
+- [ ] Corona
+- [ ] Peaks
+- [ ] Go over code from each group and intersect logic
+- [ ] Check intersection in browser (upload .bed from each group)
 
-## March 11: Group Data presentation : suggestions for future experiments
+## March 11: Clustering
 
-- [ ] MEME 
+## March 13: MEME
 
-## March 13: Make plan to divide up planned analyses
+## March 16: Let's make a plan for figures and analyses !
 
-## March 13-20 : Run R analyses for TF regulation of mRNA 
-
-## March 20 - April 20: pRactical
+## April 10: Michael Snyder guest lecture/interview
 
 ```
 Can we use data standards and reporducibility to write a paper on our findings?
@@ -477,4 +459,22 @@ Group 3 (TE): Alison, Devon, Tom, Kevin, Guilia
 - [ ] Intersect Granges
 - [ ] Go over TE intersection plots and problems
 
+## March 6: 
+
+- Fix RMarkdown with Jon
+- Introduction to RMarkdown and functions
+- Git structure -- how teams will be committing to class repository `/scratch/Users/<identikey>`
+- Discussion: Clustering
+
+#### Exercise 1: Practicing with Git
+
+Each person contributes commmits to the README.md in each group. Submit a pull request to the master branch. 
+
+#### Exercise 2: Creating a gold-standard peak set
+
+Write a function that will require peaks to be present in all replicates per TF. Then iterate over all TFs to create peak sets (GRanges objects) that consist of peaks present in all replicates. Write these peaks to one bed file per TF. Copy these peak files to your class directory `/Shares/rinn_class/students/<identikey>`. We will be reviewing these files on Monday. 
+
+Bonus: Write the function such that the number or percent of replicates required is adjustable. 
+
+Considerations: Do you want to merge the peak regions? What is the minimum overlap required? How do the results change when this parameter is varied? How many peaks do we lose by doing this approach?
 

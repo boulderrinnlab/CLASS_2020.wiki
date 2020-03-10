@@ -1,7 +1,7 @@
 
 ```
 Group 1 (mRNA): Kristen, Shelby, Ben, Soroya, Arpan
-Group 2 (lncRNA): Savannah, Michael, Tao, Dan, Graycen 
+Group 2 (lncRNA): Savannah, Michael, Thao, Dan, Graycen 
 Group 3 (TE): Alison, Devon, Tom, Kevin, Guilia
 ```
 

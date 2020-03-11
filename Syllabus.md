@@ -12,7 +12,7 @@ Group 3 (TE): Alison, Devon, Tom, Kevin, Guilia
 ### UCSC Resources
 - Peak files for each replicate `/Shares/rinn_class/data/ucsc_peaks`
 - Consensus peak files `/Shares/rinn_class/data/k562_chip/analysis/00_consensus_peaks/ucsc_peak_tracks`
-- BigWig file linke [bigWigs](https://www.dropbox.com/s/b3elgak7yphev4q/Big_wig_URLs.csv?dl=0)
+- BigWig file link [bigWigs](https://www.dropbox.com/s/b3elgak7yphev4q/Big_wig_URLs.csv?dl=0)
 
 
 ```

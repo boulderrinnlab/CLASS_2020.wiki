@@ -5,7 +5,7 @@ Group 2 (lncRNA): Savannah, Michael, Thao, Dan, Graycen
 Group 3 (TE): Alison, Devon, Tom, Kevin, Guilia
 ```
 
-## March 11: Clustering
+## March 11: Intuition for data and peak calls
 - [ ] going remote as of Friday March 13.
 - [ ] UCSC .bed for "consensus" peaks (session example "consensus peaks in UCSC class session list.
 - [ ] Load bigWigs (UTIL directory)

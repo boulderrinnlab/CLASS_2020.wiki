@@ -6,16 +6,46 @@ Group 3 (TE): Alison, Devon, Tom, Kevin, Guilia
 ```
 
 ## March 11: Clustering
-- [ ] going remote 
+- [ ] going remote as of Friday March 13.
+- [ ] UCSC .bed for "consensus" peaks (session example "consensus peaks in UCSC class session list.
+- [ ] Load bigWigs (UTIL directory)
 
-## March 13: MEME
+```
+Class Exercise: Find two TFs that have different profile plots. Find examples of their consensus peaks with bigWig replicates. Present interesting aspects about these TFs from literature (NCBI Gene). Prepare a presentation per group for Friday.
+```
+## March 13: Class presentations of TFs and or any interesting findings.
 
-## March 16: Let's make a plan for figures and analyses !
+- [ ] Intro to finding consensus peaks for your group (mRNA, lncRNA, TE(ERVH))
+
+```
+Class exercise: Find 5 interesting TFs and binding events in your group. Presentations monday
+```
+
+## March 16: Class presentations by group of findings 5 cool TFs in your group.
+
+- Introduction to clustering lecture
+- Considerations for clustering
+- Demonstration code
+
+## March 18:
+
+Going over clustering questions.
+Setting up clustering by consensus peaks
+
+```
+Class exercise: cluster all TFs by consensus peaks, cluster your groups consensus peaks
+```
+
+## March 20: Present 
+
+>> Spring Break <<
+
+## March 30: Let's make a plan for figures and analyses !
 
 ## April 10: Michael Snyder guest lecture/interview
 
 ```
-Can we use data standards and reporducibility to write a paper on our findings?
+Can we use data standards and reproducibility to write a paper on our findings?
 Let's set up the Paper-Pository on Git
 ```
 

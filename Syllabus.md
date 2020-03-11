@@ -5,14 +5,8 @@ Group 2 (lncRNA): Savannah, Michael, Thao, Dan, Graycen
 Group 3 (TE): Alison, Devon, Tom, Kevin, Guilia
 ```
 
-## March 9: 
-
-- [ ] Corona
-- [ ] Peaks
-- [ ] Go over code from each group and intersect logic
-- [ ] Check intersection in browser (upload .bed from each group)
-
 ## March 11: Clustering
+-[ ] going remote 
 
 ## March 13: MEME
 

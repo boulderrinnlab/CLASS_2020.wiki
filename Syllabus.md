@@ -16,7 +16,11 @@ Group 3 (TE): Alison, Devon, Tom, Kevin, Guilia
 
 
 ```
-Class Exercise: Find two TFs that have different profile plots. 
+Class Exercise: 
+Look through the profile plots and remake the plots for your 
+favorite TF(s) or all of them.
+
+Find two TFs that have different profile plots. 
 Find examples of their consensus peaks with bigWig replicates. 
 Present interesting aspects about these TFs from literature (NCBI Gene).
 Prepare a presentation per group for Friday.

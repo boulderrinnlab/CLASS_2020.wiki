@@ -7,6 +7,7 @@ Group 3 (TE): Alison, Devon, Tom, Kevin, Guilia
 
 ## March 11: Intuition for data and peak calls
 - [ ] going remote as of Friday March 13.
+- [ ] Browsing / spot checking consensus peaks in UCSC
 - UCSC .bed for "consensus" peaks (session example "consensus_peaks" in UCSC class session list)
 [bigWigs](https://www.dropbox.com/s/b3elgak7yphev4q/Big_wig_URLs.csv?dl=0)
 - UCSC consensus peaks are here: `/Shares/rinn_class/data/k562_chip/analysis/00_consensus_peaks/ucsc_peak_tracks`

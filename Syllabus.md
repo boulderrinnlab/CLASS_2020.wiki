@@ -11,14 +11,18 @@ Group 3 (TE): Alison, Devon, Tom, Kevin, Guilia
 - [ ] Load bigWigs (UTIL directory)
 
 ```
-Class Exercise: Find two TFs that have different profile plots. Find examples of their consensus peaks with bigWig replicates. Present interesting aspects about these TFs from literature (NCBI Gene). Prepare a presentation per group for Friday.
+Class Exercise: Find two TFs that have different profile plots. 
+Find examples of their consensus peaks with bigWig replicates. 
+Present interesting aspects about these TFs from literature (NCBI Gene).
+Prepare a presentation per group for Friday.
 ```
 ## March 13: Class presentations of TFs and or any interesting findings.
 
 - [ ] Intro to finding consensus peaks for your group (mRNA, lncRNA, TE(ERVH))
 
 ```
-Class exercise: Find 5 interesting TFs and binding events in your group. Presentations monday
+Class exercise: Find 5 interesting TFs and binding events in your group. 
+Presentations monday
 ```
 
 ## March 16: Class presentations by group of findings 5 cool TFs in your group.
@@ -33,7 +37,8 @@ Going over clustering questions.
 Setting up clustering by consensus peaks
 
 ```
-Class exercise: cluster all TFs by consensus peaks, cluster your groups consensus peaks
+Class exercise: cluster all TFs by consensus peaks, 
+cluster your groups consensus peaks
 ```
 
 ## March 20: Present 

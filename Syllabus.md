@@ -15,6 +15,8 @@ Group 3 (TE): Alison, Devon, Tom, Kevin, Guilia
 - BigWig file link [bigWigs](https://www.dropbox.com/s/b3elgak7yphev4q/Big_wig_URLs.csv?dl=0)
 
 
+[Profile plot RMarkdown output](https://www.dropbox.com/s/wo2rbqoxpy5tgg8/profile_plots.html?dl=0)
+
 ```
 Class Exercise: 
 Look through the profile plots and remake the plots for your 

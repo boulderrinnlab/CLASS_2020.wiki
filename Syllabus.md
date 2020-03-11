@@ -8,7 +8,7 @@ Group 3 (TE): Alison, Devon, Tom, Kevin, Guilia
 ## March 11: Intuition for data and peak calls
 - [ ] going remote as of Friday March 13.
 - [ ] UCSC .bed for "consensus" peaks (session example "consensus peaks in UCSC class session list.
-- [ ] Load bigWigs (UTIL directory)
+[bigWigs](https://www.dropbox.com/s/b3elgak7yphev4q/Big_wig_URLs.csv?dl=0)
 
 ```
 Class Exercise: Find two TFs that have different profile plots. 

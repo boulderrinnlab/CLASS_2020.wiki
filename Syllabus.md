@@ -6,7 +6,7 @@ Group 3 (TE): Alison, Devon, Tom, Kevin, Guilia
 ```
 
 ## March 11: Clustering
--[ ] going remote 
+- [ ] going remote 
 
 ## March 13: MEME
 

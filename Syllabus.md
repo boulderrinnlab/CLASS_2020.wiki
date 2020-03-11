@@ -26,6 +26,8 @@ Find two TFs that have different profile plots.
 Find examples of their consensus peaks with bigWig replicates. 
 Present interesting aspects about these TFs from literature (NCBI Gene).
 Prepare a presentation per group for Friday.
+
+Slack a ppt or keynote to the general channel before class on Friday.
 ```
 ## March 13: Class presentations of TFs and or any interesting findings.
 

@@ -1,64 +1,26 @@
-
 ```
 Group 1 (mRNA): Kristen, Shelby, Ben, Soroya, Arpan
 Group 2 (lncRNA): Savannah, Michael, Thao, Dan, Graycen 
 Group 3 (TE): Alison, Devon, Tom, Kevin, Guilia
 ```
+## March 16: Remote class orientation (pre cooked .Rmd)
 
-## March 11: Intuition for data and peak calls
-- [ ] going remote as of Friday March 13.
-- [ ] Browsing / spot checking consensus peaks in UCSC (session example "consensus_peaks" in UCSC class session list -- [Randomly sampled peaks](https://www.dropbox.com/s/6e5sybalztzwz7q/peaks_to_spot_check_in_ucsc.csv?dl=0) to check out)
+- [ ] Welcome to Zoooooom !
+- [ ] Break out rooms for groups
+- [ ] Slack and zoom / trello
+- [ ] Presentations
 
-### UCSC Resources
-- Peak files for each replicate `/Shares/rinn_class/data/ucsc_peaks`
-- Consensus peak files `/Shares/rinn_class/data/k562_chip/analysis/00_consensus_peaks/ucsc_peak_tracks`
-- BigWig file link [bigWigs](https://www.dropbox.com/s/b3elgak7yphev4q/Big_wig_URLs.csv?dl=0)
-
-
-[Profile plot RMarkdown output](https://www.dropbox.com/s/wo2rbqoxpy5tgg8/profile_plots.html?dl=0)
+## March 18: Intersect annotation features in GRanges for mRNA, lncRNA and TE
 
 ```
-Class Exercise: 
-Look through the profile plots and remake the plots for your 
-favorite TF(s) or all of them.
-
-Find two TFs that have different profile plots. 
-Find examples of their consensus peaks with bigWig replicates. 
-Present interesting aspects about these TFs from literature (NCBI Gene).
-Prepare a presentation per group for Friday.
-
-Slack a ppt or keynote to the general channel before class on Friday.
-```
-## March 13: Class presentations of TFs and or any interesting findings.
-
-- [ ] Intro to finding consensus peaks for your group (mRNA, lncRNA, TE(ERVH))
-
-```
-Class exercise: Find 5 interesting TFs and binding events in your group. 
-Presentations monday
+Class exercise: Profile plots of 5 different TFs @ the intersected promoters and or gene-features of interest
 ```
 
-## March 16: Class presentations by group of findings 5 cool TFs in your group.
-
-- Introduction to clustering lecture
-- Considerations for clustering
-- Demonstration code
-
-## March 18:
-
-Going over clustering questions.
-Setting up clustering by consensus peaks
-
-```
-Class exercise: cluster all TFs by consensus peaks, 
-cluster your groups consensus peaks
-```
-
-## March 20: Present 
+## March 20: Run profile plots for all DNA binding proteins intersected with your group's genomic features. 
 
 >> Spring Break <<
 
-## March 30: Let's make a plan for figures and analyses !
+## March 30: Clustering
 
 ## April 10: Michael Snyder guest lecture/interview
 
@@ -520,3 +482,26 @@ Bonus: Write the function such that the number or percent of replicates required
 
 Considerations: Do you want to merge the peak regions? What is the minimum overlap required? How do the results change when this parameter is varied? How many peaks do we lose by doing this approach?
 
+- [ ] going remote as of Friday March 13.
+- [ ] Browsing / spot checking consensus peaks in UCSC (session example "consensus_peaks" in UCSC class session list -- [Randomly sampled peaks](https://www.dropbox.com/s/6e5sybalztzwz7q/peaks_to_spot_check_in_ucsc.csv?dl=0) to check out)
+
+### UCSC Resources
+- Peak files for each replicate `/Shares/rinn_class/data/ucsc_peaks`
+- Consensus peak files `/Shares/rinn_class/data/k562_chip/analysis/00_consensus_peaks/ucsc_peak_tracks`
+- BigWig file link [bigWigs](https://www.dropbox.com/s/b3elgak7yphev4q/Big_wig_URLs.csv?dl=0)
+
+
+[Profile plot RMarkdown output](https://www.dropbox.com/s/wo2rbqoxpy5tgg8/profile_plots.html?dl=0)
+
+```
+Class Exercise: 
+Look through the profile plots and remake the plots for your 
+favorite TF(s) or all of them.
+
+Find two TFs that have different profile plots. 
+Find examples of their consensus peaks with bigWig replicates. 
+Present interesting aspects about these TFs from literature (NCBI Gene).
+Prepare a presentation per group for Friday.
+
+Slack a ppt or keynote to the general channel before class on Friday.
+```

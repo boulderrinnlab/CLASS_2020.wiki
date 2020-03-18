@@ -3,24 +3,32 @@ Group 1 (mRNA): Kristen, Shelby, Ben, Soroya, Arpan
 Group 2 (lncRNA): Savannah, Michael, Thao, Dan, Graycen 
 Group 3 (TE): Alison, Devon, Tom, Kevin, Guilia
 ```
-## March 16: Remote class orientation (pre cooked .Rmd)
-
-- [ ] Welcome to Zoooooom !
-- [ ] Break out rooms for groups
-- [ ] Slack and zoom / trello
-- [ ] Presentations
 
 ## March 18: Intersect annotation features in GRanges for mRNA, lncRNA and TE
 
-```
-Class exercise: Profile plots of 5 different TFs @ the intersected promoters and or gene-features of interest
-```
+[Intersect_excercise.Rmd](https://www.dropbox.com/s/ik7ypkbigjiu8u4/intersect_exercise.Rmd?dl=0)
 
-## March 20: Run profile plots for all DNA binding proteins intersected with your group's genomic features. 
+Do intersects in class for your "biotype"
+
+```
+Class exercise (presentations Friday March 20): Find some interesting examples for your group (5 TFs).
+
+Is there a trend with number of peaks and number of overlaps? How could we "shuffle" to understand if this is significant or happens by chance?
+
+Which ones bind your biotype more than others? What is the most unique DNA binding protein for your group?  
+
+```
+## March 20: Group presentations 1 member per TF or story etc. 
 
 >> Spring Break <<
 
 ## March 30: Clustering
+
+## April 1: No class : APRIL-FOOLs <- Present interesting clustering results for all TFs and based on intersections of "biotypes"
+
+## April 3: Significance in data (FDR, hypergeometric). 
+
+## April 6: LOLA, MEME and other meta intersections
 
 ## April 10: Michael Snyder guest lecture/interview
 
@@ -505,3 +513,9 @@ Prepare a presentation per group for Friday.
 
 Slack a ppt or keynote to the general channel before class on Friday.
 ```
+## March 16: Remote class orientation (pre cooked .Rmd)
+
+- [ ] Welcome to Zoooooom !
+- [ ] Break out rooms for groups
+- [ ] Slack and zoom / trello
+- [ ] Presentations

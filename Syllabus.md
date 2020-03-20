@@ -8,7 +8,7 @@ Group 3 (TE): Alison, Devon, Tom, Kevin, Guilia
 ## March 20: Group presentations 1 member per TF or story etc. 
 
 >> Spring Break <<
-[Paper to read on mRNA and lncRNA promoter properties] (https://www.dropbox.com/s/ux3e7xzl9lsflxz/Mele_et_al.pdf?dl=0)
+[Paper to read on mRNA and lncRNA promoter properties](https://www.dropbox.com/s/ux3e7xzl9lsflxz/Mele_et_al.pdf?dl=0)
 
 ## March 30: Clustering
 

@@ -4,23 +4,11 @@ Group 2 (lncRNA): Savannah, Michael, Thao, Dan, Graycen
 Group 3 (TE): Alison, Devon, Tom, Kevin, Guilia
 ```
 
-## March 18: Intersect annotation features in GRanges for mRNA, lncRNA and TE
-
-[Intersect_excercise.Rmd](https://www.dropbox.com/s/ik7ypkbigjiu8u4/intersect_exercise.Rmd?dl=0)
-
-Do intersects in class for your "biotype"
-
-```
-Class exercise (presentations Friday March 20): Find some interesting examples for your group (5 TFs).
-
-Is there a trend with number of peaks and number of overlaps? How could we "shuffle" to understand if this is significant or happens by chance?
-
-Which ones bind your biotype more than others? What is the most unique DNA binding protein for your group?  
-
 ```
 ## March 20: Group presentations 1 member per TF or story etc. 
 
 >> Spring Break <<
+[Paper to read on mRNA and lncRNA promoter properties] (https://www.dropbox.com/s/ux3e7xzl9lsflxz/Mele_et_al.pdf?dl=0)
 
 ## March 30: Clustering
 
@@ -519,3 +507,16 @@ Slack a ppt or keynote to the general channel before class on Friday.
 - [ ] Break out rooms for groups
 - [ ] Slack and zoom / trello
 - [ ] Presentations
+
+## March 18: Intersect annotation features in GRanges for mRNA, lncRNA and TE
+
+[Intersect_excercise.Rmd](https://www.dropbox.com/s/ik7ypkbigjiu8u4/intersect_exercise.Rmd?dl=0)
+
+Do intersects in class for your "biotype"
+
+```
+Class exercise (presentations Friday March 20): Find some interesting examples for your group (5 TFs).
+
+Is there a trend with number of peaks and number of overlaps? How could we "shuffle" to understand if this is significant or happens by chance?
+
+Which ones bind your biotype more than others? What is the most unique DNA binding protein for your group?  

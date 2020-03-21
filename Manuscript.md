@@ -2,13 +2,10 @@
 ? Global data set and reproducible 
 ? LOLA matrix
 
-
-
 2) # of TFs bound at a given promoter
 * Validates mRNAs have more TFs
 * histogram
 * This similar by expression to marta
-
 
 3) Lead us to find Ghosts: 1,363
   A)*  7 Tfs (elbow in both mRNA and lncRNA promoters)

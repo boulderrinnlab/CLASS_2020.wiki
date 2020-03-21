@@ -2,7 +2,7 @@
 ? Global data set and reproducible 
 ? LOLA matrix
 
-2) # of TFs bound at a given promoter
+2) Number of TFs bound at a given promoter
 * Validates mRNAs have more TFs
 * histogram
 * This similar by expression to marta

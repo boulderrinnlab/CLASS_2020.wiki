@@ -2,25 +2,43 @@
 Group 1 (mRNA): Kristen, Shelby, Ben, Soroya, Arpan
 Group 2 (lncRNA): Savannah, Michael, Thao, Dan, Graycen 
 Group 3 (TE): Alison, Devon, Tom, Kevin, Guilia
-```
-
-```
-## March 20: Group presentations 1 member per TF or story etc. 
-
->> Spring Break <<
-```
-
 [Paper to read on mRNA and lncRNA promoter properties](https://www.dropbox.com/s/ux3e7xzl9lsflxz/Mele_et_al.pdf?dl=0)
 ```
-## March 30: Clustering
+ADD OLIGO GAMES promoter paper
+```
+## March 30: Functions, Features and Fun and git organization for analyses
 
-## April 1: No class : APRIL-FOOLs <- Present interesting clustering results for all TFs and based on intersections of "biotypes"
+## April 1: No class : APRIL-FOOLs <- Present interesting promoters that have many DNA binding protein events. 
+Clustering
 
-## April 3: Significance in data (FDR, hypergeometric). 
+## April 3: Presentation Mele Figure and finding per group. Findings from Clustering (what groupings make sense, are there different clustering groups when you compare all promoters to your subset?  
 
-## April 6: LOLA, MEME and other meta intersections
+## April 6: Expression comparisons -- recapitulate Mele et al finding that more TFs higher expression.
+- Class excercise: are there promoters with lots of TFs that are not expressed? At what point would we say there are a lot of TFs bound :) ? Hint: histogram of co-occurrence matrix.
+
+## April 8: 
+- Walk through results (ghosts)
+- Other questions to analyze? Distribute analyses. 
+- Prepare questions for Michael Snyder
 
 ## April 10: Michael Snyder guest lecture/interview
+
+## April 13: presentations of expression to occurrence within groups
+
+## April 15: Permutation to see if overlaps are enriched by genomic features
+Significance in data (FDR, hypergeometric, ranksum, Fisher, Wilxcon ). 
+
+## April 17: Statistical permutation presentations 
+
+## April 20: Make a Final set of analyses : Distribute figure tasks
+
+## April 22: Work through making figures 
+
+## April 24: Figure from each group due in .Rmd
+
+## April 27: Finalize Figures and git
+
+## April 29: Sweep up the workshop !
 
 ```
 Can we use data standards and reproducibility to write a paper on our findings?

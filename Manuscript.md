@@ -59,11 +59,8 @@ Ghost Features
 ?? How many genes < 7 TFs are off and what proteins are on both those groups cannot explain it. 
 
 * No go terms associated (could be due to lncRNAs)
-
-
-4) What are the genes where mRNA and lncRNAs look similar 
+What are the genes where mRNA and lncRNAs look similar 
 ?? contour plots show similar pattern zoom into that cloud -- PhyloCSF?
-
 
 5) TEs
 ? Global map of:  What TF have a more than random genomic average of overlapping with which TEs

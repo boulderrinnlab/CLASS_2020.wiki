@@ -3,8 +3,6 @@ Group 1 (mRNA): Kristen, Shelby, Ben, Soroya, Arpan
 Group 2 (lncRNA): Savannah, Michael, Thao, Dan, Graycen 
 Group 3 (TE): Alison, Devon, Tom, Kevin, Guilia
 ```
-##### March 30: Functions, Features and Fun and git organization for analyses
-
 [Paper to read on mRNA and lncRNA promoter properties](https://www.dropbox.com/s/ux3e7xzl9lsflxz/Mele_et_al.pdf?dl=0)
 
 [Second paper to read on promoter properties](https://www.dropbox.com/s/m4832lsedpt826f/Genome%20Res.-2019-Mattioli-gr.242222.118.pdf?dl=0)
@@ -541,3 +539,5 @@ Class exercise (presentations Friday March 20): Find some interesting examples f
 Is there a trend with number of peaks and number of overlaps? How could we "shuffle" to understand if this is significant or happens by chance?
 
 Which ones bind your biotype more than others? What is the most unique DNA binding protein for your group?  
+
+##### March 30: Functions, Features and Fun and git organization for analyses

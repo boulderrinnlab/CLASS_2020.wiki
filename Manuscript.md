@@ -1,14 +1,13 @@
 Results:
 
 1) Run Pipeline
-	* Files that failed 
-* features of NF_core and Singularity that are used for reproducibility
-* git hub to reproduce the paper
-*Global data set a 
-* Intersecting peaks in replicates for conservative measure
-	* DNA binding proteins that failed (MCM etc) -- spoRADic binding.
-* Global clustering validates known controls (? Add input)
-	* zoom in on ATF3, Pol II etc with colors
+-[x] features of NF_core and Singularity that are used for reproducibility
+-[x] Files that failed 
+-[x] git hub to reproduce the paper
+-[x] Intersecting peaks in replicates for conservative measure
+	-[x] DNA binding proteins that failed (MCM etc) -- spoRADic binding.
+-[x] Global clustering validates known controls (? Add input)
+	-[x] zoom in on ATF3, Pol II etc with colors
 
 
 2)Global Promoter properties of DNA binding (count-occurance)

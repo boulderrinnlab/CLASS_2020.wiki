@@ -6,7 +6,7 @@ I. Run Pipeline
 - [x] Files that failed 
 - [x] Intersecting peaks in replicates for conservative measure
 	- [x] DNA binding proteins that failed (MCM etc) -- spoRADic binding.
-- [ ] *mRNA group* Global clustering validates known controls (binary)
+- [ ] **mRNA group** Global clustering validates known controls (binary)
 	- [ ] zoom in on ATF3, Pol II etc with colors
 - [x] git hub to reproduce the paper
 

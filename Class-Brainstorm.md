@@ -1,5 +1,7 @@
 A while back (*way back in the 'ole in-person days*) we went around and collected analysis suggestions that could be performed with this data. I've added them here so that they can be pursued by any group or individual who would like to satisfy their curiosity / enrich the paper with these additional analyses. We've done a lot of work to build a nice foundation of clean data and in doing so we've created a nice jumping off point for any of these analyses. 
 
+NOTE: If you'd like to add to or modify the description of your analysis, you can edit this page. *Please don't use your newfound power to edit the Syllabus page!*
+
 ## Possible analyses:
 
 **Kristen**: 

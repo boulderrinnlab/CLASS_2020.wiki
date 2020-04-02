@@ -10,7 +10,11 @@ Group 3 (TE): Alison, Devin, Tom, Kevin, Guilia
 ##### April 1: No class : APRIL-FOOLs <- Present interesting promoters that have many DNA binding protein events. 
 Clustering
 
-##### April 3: Presentation Mele Figure and finding per group. Findings from Clustering (what groupings make sense, are there different clustering groups when you compare all promoters to your subset?  
+##### April 3: Findings from clustering & paper figure presentations
+- Present a figure and associated analysis/findings from each paper (Mele et al. & Mattioli et al.)
+- Present findings from your clustering exercise:
+    - What groupings make sense? 
+    - Are there different clustering groupings when you compare all promoters vs your subset?
 
 ##### April 6: Expression comparisons -- recapitulate Mele et al finding that more TFs higher expression.
 - Class excercise: are there promoters with lots of TFs that are not expressed? At what point would we say there are a lot of TFs bound :) ? Hint: histogram of co-occurrence matrix.

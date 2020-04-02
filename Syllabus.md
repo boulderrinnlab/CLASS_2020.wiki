@@ -1,7 +1,7 @@
 ```
 Group 1 (mRNA): Kristen, Shelby, Ben, Soroya, Arpan
 Group 2 (lncRNA): Savannah, Michael, Thao, Dan, Graycen 
-Group 3 (TE): Alison, Devon, Tom, Kevin, Guilia
+Group 3 (TE): Alison, Devin, Tom, Kevin, Guilia
 ```
 [Paper to read on mRNA and lncRNA promoter properties](https://www.dropbox.com/s/ux3e7xzl9lsflxz/Mele_et_al.pdf?dl=0)
 

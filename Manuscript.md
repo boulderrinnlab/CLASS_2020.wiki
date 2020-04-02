@@ -1,16 +1,17 @@
 Results:
 
-Run Pipeline
+I. Run Pipeline 
+
 - [x] features of NF_core and Singularity that are used for reproducibility
 - [x] Files that failed 
-- [x] git hub to reproduce the paper
 - [x] Intersecting peaks in replicates for conservative measure
 	- [x] DNA binding proteins that failed (MCM etc) -- spoRADic binding.
-- [x] Global clustering validates known controls (? Add input)
-	- [x] zoom in on ATF3, Pol II etc with colors
+- [ ] *mRNA group* Global clustering validates known controls (binary)
+	- [ ] zoom in on ATF3, Pol II etc with colors
+- [x] git hub to reproduce the paper
 
+II. Global Promoter properties of DNA binding (count-occurance)
 
-2)Global Promoter properties of DNA binding (count-occurance)
 ? Global counting : Statistical significance of elbow @7TFs
 * Global binding 
 * Profile plots

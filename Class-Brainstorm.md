@@ -40,7 +40,7 @@ NOTE: If you'd like to add to or modify the description of your analysis, you ca
 - Which TFs are enriched for cell motility related genes?
 
 **Soraya**:
-- Are their TFs enriched for repeat expansion hotspots?
+- Are there TFs enriched for repeat expansion hotspots?
 
 **Thao**:
 - What are the empirical motifs in K562s for the TFs?

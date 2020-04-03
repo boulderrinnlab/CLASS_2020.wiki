@@ -6,27 +6,26 @@ I. Run Pipeline
 - [x] Files that failed 
 - [x] Intersecting peaks in replicates for conservative measure
 	- [x] DNA binding proteins that failed (MCM etc) -- spoRADic binding.
-- [ ] **mRNA team** Global clustering validates known controls (binary)
+- [ ] **mRNA_team_global_clustering** validates known controls (binary)
 	- [ ] zoom in on ATF3, Pol II etc with colors
 - [x] git hub to reproduce the paper
 
 II. Global Promoter properties of DNA binding (count-occurance)
-
 - [ ] Permute peaks with promoters which TFs are significantly overlapped at promoter than by chance (which are not)
 
 ? mRNA/ lncRNA specificity score (permutation and or Z score ala Kelley frip)
 ? Pony examples of lncRNA and mRNA preferred binding 
 ? More?
 
-- [ ] **lncRNA team** Profile plots 
-- [ ] **lncRNA team** histogram of # of co-occurances (#tf's bound per promoter)
-- [ ] **mRNA team** plot of number of peaks per TF vs number of overlaps (linear). 
-- [ ] **mRNA team** plot of number of peaks per TF vs lncRNA and mRNA promoters separately (slope ~ .5, validates Mele et al.)
-- [ ] **TE team** Permute to determine which TFs prefer lncRNA versus mRNA promoters (example of each)
+- [ ] **lncRNA_team_Profile plots** 
+- [ ] **TE_team_histogram** of # of co-occurances (#tf's bound per promoter)
+- [ ] **mRNA_team_feature_count_plot** of number of peaks per TF vs number of overlaps (linear). 
+- [ ] **mRNA team_lncRNA_vs_mRNA** plot of number of peaks per TF vs lncRNA and mRNA promoters separately (slope ~ .5, validates Mele et al.)
+- [ ] **TE_team_permuted_feature_overlaps** Permute to determine which TFs prefer lncRNA versus mRNA promoters (example of each)
 
 III. Promoter binding events versus expression
 
-- [ ] **lncRNA team** number of binding events and expression correlation (linear -- validates mele).
+- [ ] **lncRNA_team_expression_versus_binding** number of binding events and expression correlation (linear -- validates mele).
 - [ ] **mRNA team** mRNA promoter binding events versus experssion for mRNA and lncRNA separately.
 - [ ] **lncRNA team** Compare and contrast expressed lncRNA and mRNA promoters for similarities and differences in binding factors
 - [ ] **TE team** distribution of binding events at "not expressed promoters" -- elbow at 7. (pony example)

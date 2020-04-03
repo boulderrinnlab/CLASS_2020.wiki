@@ -17,7 +17,7 @@ II. Global Promoter properties of DNA binding (count-occurance)
 ? Pony examples of lncRNA and mRNA preferred binding 
 ? More?
 
-- [ ] **lncRNA_team_Profile plots** 
+- [ ] **lncRNA_team_profile_plots** 
 - [ ] **TE_team_histogram** of # of co-occurances (#tf's bound per promoter)
 - [ ] **mRNA_team_feature_count_plot** of number of peaks per TF vs number of overlaps (linear). 
 - [ ] **mRNA team_lncRNA_vs_mRNA** plot of number of peaks per TF vs lncRNA and mRNA promoters separately (slope ~ .5, validates Mele et al.)

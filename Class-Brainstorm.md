@@ -13,6 +13,7 @@ NOTE: If you'd like to add to or modify the description of your analysis, you ca
 
 **Graycen**:
 - Look for Superenhancers & which are active in K562s.
+- TF binding effects on splicing efficiency?
 
 **Savannah**:
 - Which TFs tend to colocalize?

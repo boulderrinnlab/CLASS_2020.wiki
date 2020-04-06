@@ -3,18 +3,6 @@ Group 1 (mRNA): Kristen, Shelby, Ben, Soroya, Arpan
 Group 2 (lncRNA): Savannah, Michael, Thao, Dan, Graycen 
 Group 3 (TE): Alison, Devin, Tom, Kevin, Guilia
 ```
-[Paper to read on mRNA and lncRNA promoter properties](https://www.dropbox.com/s/ux3e7xzl9lsflxz/Mele_et_al.pdf?dl=0)
-
-[Second paper to read on promoter properties](https://www.dropbox.com/s/m4832lsedpt826f/Genome%20Res.-2019-Mattioli-gr.242222.118.pdf?dl=0)
-
-##### April 1: No class : APRIL-FOOLs <- Present interesting promoters that have many DNA binding protein events. 
-Clustering
-
-##### April 3: Findings from clustering & paper figure presentations
-- Present a figure and associated analysis/findings from each paper (Mele et al. & Mattioli et al.)
-- Present findings from your clustering exercise:
-    - What groupings make sense? 
-    - Are there different clustering groupings when you compare all promoters vs your subset?
 
 ##### April 6: Expression comparisons -- recapitulate Mele et al finding that more TFs higher expression.
 - Class excercise: are there promoters with lots of TFs that are not expressed? At what point would we say there are a lot of TFs bound :) ? Hint: histogram of co-occurrence matrix.
@@ -545,3 +533,16 @@ Is there a trend with number of peaks and number of overlaps? How could we "shuf
 Which ones bind your biotype more than others? What is the most unique DNA binding protein for your group?  
 
 ##### March 30: Functions, Features and Fun and git organization for analyses
+
+[Paper to read on mRNA and lncRNA promoter properties](https://www.dropbox.com/s/ux3e7xzl9lsflxz/Mele_et_al.pdf?dl=0)
+
+[Second paper to read on promoter properties](https://www.dropbox.com/s/m4832lsedpt826f/Genome%20Res.-2019-Mattioli-gr.242222.118.pdf?dl=0)
+
+##### April 1: No class : APRIL-FOOLs <- Present interesting promoters that have many DNA binding protein events. 
+Clustering
+
+##### April 3: Findings from clustering & paper figure presentations
+- Present a figure and associated analysis/findings from each paper (Mele et al. & Mattioli et al.)
+- Present findings from your clustering exercise:
+    - What groupings make sense? 
+    - Are there different clustering groupings when you compare all promoters vs your subset?

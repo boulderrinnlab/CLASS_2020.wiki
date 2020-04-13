@@ -3,25 +3,14 @@ Group 1 (mRNA): Kristen, Shelby, Ben, Soroya, Arpan
 Group 2 (lncRNA): Savannah, Michael, Thao, Dan, Graycen 
 Group 3 (TE): Alison, Devin, Tom, Kevin, Guilia
 ```
-
-##### April 6: Expression comparisons -- recapitulate Mele et al finding that more TFs higher expression.
-- Class excercise: are there promoters with lots of TFs that are not expressed? At what point would we say there are a lot of TFs bound :) ? Hint: histogram of co-occurrence matrix.
-
-##### April 8: 
-- Walk through results (ghosts)
-- Other questions to analyze? Distribute analyses. 
-- Prepare questions for Michael Snyder
-
-##### April 10: Michael Snyder guest lecture/interview
-
 ##### April 13: presentations of expression to occurrence within groups
+[Intuitive Statistics Lecture] (https://www.dropbox.com/s/95iq9veg5e7qp1y/Permuation_false_discovery.pdf?dl=0)
 
-##### April 15: Permutation to see if overlaps are enriched by genomic features
-Significance in data (FDR, hypergeometric, ranksum, Fisher, Wilxcon ). 
+##### April 15:  Make a Final set of analyses : Distribute figure tasks
 
-##### April 17: Statistical permutation presentations 
+##### April 17: Work through making figures 
 
-##### April 20: Make a Final set of analyses : Distribute figure tasks
+##### April 20: Work through making figures 
 
 ##### April 22: Work through making figures 
 
@@ -29,7 +18,7 @@ Significance in data (FDR, hypergeometric, ranksum, Fisher, Wilxcon ).
 
 ##### April 27: Finalize Figures and git
 
-## April 29: Sweep up the workshop !
+#### April 29: Sweep up the workshop !
 
 ```
 Can we use data standards and reproducibility to write a paper on our findings?
@@ -546,3 +535,12 @@ Clustering
 - Present findings from your clustering exercise:
     - What groupings make sense? 
     - Are there different clustering groupings when you compare all promoters vs your subset?
+##### April 6: Expression comparisons -- recapitulate Mele et al finding that more TFs higher expression.
+- Class excercise: are there promoters with lots of TFs that are not expressed? At what point would we say there are a lot of TFs bound :) ? Hint: histogram of co-occurrence matrix.
+
+##### April 8: 
+- Walk through results (ghosts)
+- Other questions to analyze? Distribute analyses. 
+- Prepare questions for Michael Snyder
+
+##### April 10: Michael Snyder guest lecture/interview

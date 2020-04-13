@@ -6,6 +6,8 @@ Group 3 (TE): Alison, Devin, Tom, Kevin, Guilia
 ##### April 13: Permutation test class exercise
 [Intuitive Statistics Lecture](https://www.dropbox.com/s/95iq9veg5e7qp1y/Permuation_false_discovery.pdf?dl=0)
 
+Groups will work on `permutation_test_class.Rmd`
+
 ##### April 15:  Make a Final set of analyses : Distribute figure tasks
 
 ##### April 17: Work through making figures 

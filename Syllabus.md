@@ -3,7 +3,7 @@ Group 1 (mRNA): Kristen, Shelby, Ben, Soroya, Arpan
 Group 2 (lncRNA): Savannah, Michael, Thao, Dan, Graycen 
 Group 3 (TE): Alison, Devin, Tom, Kevin, Guilia
 ```
-##### April 13: presentations of expression to occurrence within groups
+##### April 13: Permutation test class exercise
 [Intuitive Statistics Lecture](https://www.dropbox.com/s/95iq9veg5e7qp1y/Permuation_false_discovery.pdf?dl=0)
 
 ##### April 15:  Make a Final set of analyses : Distribute figure tasks

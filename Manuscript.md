@@ -19,10 +19,10 @@ II. Global Promoter properties of DNA binding (count-occurance)
 ? Pony examples of lncRNA and mRNA preferred binding 
 ? More?
 
-- [ ] **lncRNA_team_profile_plots** 
-- [ ] **TE_team_histogram** of # of co-occurances (#tf's bound per promoter)
-- [ ] **mRNA_team_feature_count_plot** of number of peaks per TF vs number of overlaps (linear). 
-- [ ] **mRNA team_lncRNA_vs_mRNA** plot of number of peaks per TF vs lncRNA and mRNA promoters separately (slope ~ .5, validates Mele et al.)
+- [ ] **[lncRNA_team_profile_plots](https://github.com/boulderrinnlab/CLASS_2020/issues/30)** Show some example profiles for TSS
+- [ ] **[TE_team_density_plot](https://github.com/boulderrinnlab/CLASS_2020/issues/31)** of # of co-occurances (#tf's bound per promoter)
+- [ ] **[mRNA_team_feature_count_plot](https://github.com/boulderrinnlab/CLASS_2020/issues/32)** of number of peaks per TF vs number of overlaps (linear). 
+- [ ] **[mRNA_team_lncRNA_vs_mRNA](https://github.com/boulderrinnlab/CLASS_2020/issues/34)** plot of number of peaks per TF vs lncRNA and mRNA promoters separately (slope ~ .5, validates Mele et al.)
 - [ ] **mRNA_team_permuted_feature_overlaps** Permute to determine which TFs prefer lncRNA versus mRNA promoters (example of each)
 
 III. Promoter binding events versus expression
@@ -59,7 +59,7 @@ Ghost Features
 V. Repeat family properties of DNA binding
 
 - [ ] **TE team** Permutation analysis of significant overlap with a given "family of repeats" (pony example)
-- [ ] **TE team** Globabal heat map of significant overlaps and clustering.
+- [ ] **TE team** Global heat map of significant overlaps and clustering.
 - [ ] **TE team** Ponies for each family 
 
 

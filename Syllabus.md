@@ -3,18 +3,18 @@ Group 1 (mRNA): Kristen, Shelby, Ben, Soroya, Arpan
 Group 2 (lncRNA): Savannah, Michael, Thao, Dan, Graycen 
 Group 3 (TE): Alison, Devin, Tom, Kevin, Guilia
 ```
-##### April 13: Permutation test class exercise
+##### April 13: Permutation test class exercise I
 [Intuitive Statistics Lecture](https://www.dropbox.com/s/95iq9veg5e7qp1y/Permuation_false_discovery.pdf?dl=0)
 
 Groups will work on `permutation_test_class.Rmd`
 
-##### April 15:  Make a Final set of analyses : Distribute figure tasks
+##### April 15: Permutation test class exercise II
 
-##### April 17: Work through making figures 
+##### April 17: Design manuscript outline 
 
-##### April 20: Work through making figures 
+##### April 20: Work through making figures -- clean code and figures in .Rmd
 
-##### April 22: Work through making figures 
+##### April 22: Work through making figures -- clean code and figures in .Rmd
 
 ##### April 24: Figure from each group due in .Rmd
 

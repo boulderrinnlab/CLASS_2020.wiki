@@ -8,7 +8,7 @@ I. Run Pipeline
 - [x] Files that failed 
 - [x] Intersecting peaks in replicates for conservative measure
 	- [x] DNA binding proteins that failed (MCM etc) -- spoRADic binding.
-- [ ] **mRNA_team_global_clustering** validates known controls (binary)
+- [ ] **[mRNA_team_global_clustering](https://github.com/boulderrinnlab/CLASS_2020/issues/29)** validates known controls (binary)
 	- [ ] zoom in on ATF3, Pol II etc with colors
 - [x] git hub to reproduce the paper
 

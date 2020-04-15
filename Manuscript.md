@@ -27,8 +27,7 @@ II. Global Promoter properties of DNA binding (count-occurance)
 
 III. Promoter binding events versus expression
 
-- [ ] **lncRNA_team_expression_versus_binding** number of binding events and expression correlation (linear -- validates mele).
-- [ ] **mRNA team** mRNA promoter binding events versus experssion for mRNA and lncRNA separately.
+- [ ] **lncRNA_team_expression_versus_binding** number of binding events and expression correlation (linear -- validates mele). Trend line for for mRNA and lncRNA separately.
 - [ ] **lncRNA team** Compare and contrast expressed lncRNA and mRNA promoters for similarities and differences in binding factors
 - [ ] **TE team** distribution of binding events at "not expressed promoters" -- elbow at 7. (pony example)
 - [ ] **TE team** subset permutations are there TFs that are enriched on highly expressed versus lowly expressed (not continuous top 10% vs low 10% ghosts). 

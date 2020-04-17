@@ -29,14 +29,13 @@ III. Promoter binding events versus expression
 
 - [ ] **[lncRNA_team_expression_versus_binding](https://github.com/boulderrinnlab/CLASS_2020/issues/35)** number of binding events and expression correlation (linear -- validates mele). Trend line for for mRNA and lncRNA separately.
 - [ ] **[TE_team_density_plots](https://github.com/boulderrinnlab/CLASS_2020/issues/36)** Histograms for number of binding events for expressed and non-expressed and lncRNA and mRNA separately (see slide 19 of Snyder presentation for example).
-- [ ] **TE team** distribution of binding events at "not expressed promoters" -- elbow at 7. (pony example)
-- [ ] **TE team** subset permutations are there TFs that are enriched on highly expressed versus lowly expressed (not continuous top 10% vs low 10% ghosts). 
+
 	
 
 IV. Ghosts
 
-- [ ] **mRNA team** Look at enrichment of TFs on reservoirs with Chi-Squared test.
-- [ ] **lncRNA team** ghost promoters with Pol II versus no pol II (number of binding events different?)
+- [ ] **[mRNA_team_low_expression_enriched](https://github.com/boulderrinnlab/CLASS_2020/issues/37)** Look at enrichment of TFs on reservoirs with Chi-Squared test.
+- [ ] **[lncRNA_team_polII_vs_nonPolII](https://github.com/boulderrinnlab/CLASS_2020/issues/38)** ghost promoters with Pol II versus no pol II (number of binding events different?)
 - [ ] ? Nascent RNA seq ?
 
 

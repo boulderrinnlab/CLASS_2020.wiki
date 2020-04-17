@@ -57,9 +57,7 @@ Ghost Features
 
 V. Repeat family properties of DNA binding
 
-- [ ] **TE team** Permutation analysis of significant overlap with a given "family of repeats" (pony example)
-- [ ] **TE team** Global heat map of significant overlaps and clustering.
-- [ ] **TE team** Ponies for each family 
+- [ ] **[TE_team_repeat_enrichment](https://github.com/boulderrinnlab/CLASS_2020/issues/39)** Permutation analysis of significant overlap with a given "family of repeats" (pony example), Global heat map of significant overlaps and clustering, Ponies for each family 
 
 
 

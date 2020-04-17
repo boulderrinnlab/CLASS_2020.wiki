@@ -23,7 +23,7 @@ II. Global Promoter properties of DNA binding (count-occurance)
 - [ ] **[TE_team_density_plot](https://github.com/boulderrinnlab/CLASS_2020/issues/31)** of # of co-occurances (#tf's bound per promoter)
 - [ ] **[mRNA_team_feature_count_plot](https://github.com/boulderrinnlab/CLASS_2020/issues/32)** of number of peaks per TF vs number of overlaps (linear). 
 - [ ] **[mRNA_team_lncRNA_vs_mRNA](https://github.com/boulderrinnlab/CLASS_2020/issues/34)** plot of number of peaks per TF vs lncRNA and mRNA promoters separately (slope ~ .5, validates Mele et al.)
-- [ ] **mRNA_team_permuted_feature_overlaps** Permute to determine which TFs prefer lncRNA versus mRNA promoters (example of each)
+- [ ] **[mRNA_team_lncRNAmRNA_overlaps](https://github.com/boulderrinnlab/CLASS_2020/issues/34)** Determine which TFs prefer lncRNA versus mRNA promoters (example of each)
 
 III. Promoter binding events versus expression
 

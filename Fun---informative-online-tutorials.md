@@ -1,5 +1,7 @@
 ## Here are some good online resources:
 
+[Good R tutorial on statistics](https://www.youtube.com/watch?v=_V8eKsto3Ug)
+
 ### Easy guide to permissions:
 
 http://linuxcommand.org/lc3_lts0090.php

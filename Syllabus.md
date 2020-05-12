@@ -3,31 +3,7 @@ Group 1 (mRNA): Kristen, Shelby, Ben, Soroya, Arpan
 Group 2 (lncRNA): Savannah, Michael, Thao, Dan, Graycen 
 Group 3 (TE): Alison, Devin, Tom, Kevin, Guilia
 ```
-##### April 13: Permutation test class exercise I
-[Intuitive Statistics Lecture](https://www.dropbox.com/s/95iq9veg5e7qp1y/Permuation_false_discovery.pdf?dl=0)
 
-Groups will work on `permutation_test_class.Rmd`
-
-##### April 15: Permutation test class exercise II
-
-##### April 17: Design manuscript outline 
-
-##### April 20: Work through making figures -- clean code and figures in .Rmd
-
-##### April 22: Work through making figures -- clean code and figures in .Rmd
-
-##### April 24: Figure from each group due in .Rmd
-
-##### April 27: Finalize Figures and git
-
-#### April 29: Sweep up the workshop !
-
-```
-Can we use data standards and reproducibility to write a paper on our findings?
-Let's set up the Paper-Pository on Git
-```
-
-+++++++++++++++++++++++
 
 ## January 13: Introduction and overview of course
 
@@ -546,3 +522,29 @@ Clustering
 - Prepare questions for Michael Snyder
 
 ##### April 10: Michael Snyder guest lecture/interview
+
+##### April 13: Permutation test class exercise I
+[Intuitive Statistics Lecture](https://www.dropbox.com/s/95iq9veg5e7qp1y/Permuation_false_discovery.pdf?dl=0)
+
+Groups will work on `permutation_test_class.Rmd`
+
+##### April 15: Permutation test class exercise II
+
+##### April 17: Design manuscript outline 
+
+##### April 20: Work through making figures -- clean code and figures in .Rmd
+
+##### April 22: Work through making figures -- clean code and figures in .Rmd
+
+##### April 24: Figure from each group due in .Rmd
+
+##### April 27: Finalize Figures and git
+
+#### April 29: Sweep up the workshop !
+
+```
+Can we use data standards and reproducibility to write a paper on our findings?
+Let's set up the Paper-Pository on Git
+```
+
++++++++++++++++++++++++
